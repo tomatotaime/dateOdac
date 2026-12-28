@@ -1,0 +1,192 @@
+1901|O|Australie|Naissance de la fédération australienne|Six colonies britanniques s'unissent.|3
+1901|E|Suède|Remise des premiers prix Nobel|Wilhelm Röntgen est récompensé pour les rayons X.|2
+1902|M|Martinique|Éruption de la montagne Pelée|Saint-Pierre et ses 28 000 habitants sont anéantis.|2
+1903|M|États-Unis|Premier vol motorisé des frères Wright|Il dure douze secondes.|1
+1904|A|Mandchourie|Début de la guerre russo-japonaise|Pour la première fois, une puissance asiatique moderne bat un empire européen.|3
+1904|F|Namibie|Début du génocide des Herero|Il est perpétré par l'armée coloniale allemande.|4
+1905|E|Suisse|Einstein publie la relativité restreinte|Il travaille alors à l'Office des brevets de Berne.|1
+1905|E|Russie|Dimanche rouge à Saint-Pétersbourg|La troupe tire sur une foule pacifique.|3
+1906|M|Californie|Séisme de San Francisco|Les incendies détruisent la plus grande partie de la ville.|2
+1906|P|Iran|Révolution constitutionnelle persane|Le pays se dote d'un parlement.|4
+1907|E|France|Picasso peint Les Demoiselles d'Avignon|Le tableau annonce le cubisme.|1
+1907|O|Nouvelle-Zélande|La Nouvelle-Zélande devient un dominion|Elle gagne en autonomie dans l'Empire britannique.|4
+1908|M|Détroit|Lancement de la Ford T|Plus de quinze millions d'exemplaires seront vendus.|2
+1908|P|Empire ottoman|Révolution des Jeunes-Turcs|Le sultan doit rétablir la Constitution.|4
+1908|A|Chine|Puyi devient empereur à deux ans|Il sera le dernier empereur de Chine.|3
+1910|M|Mexique|Début de la révolution mexicaine|Zapata et Pancho Villa en deviennent les héros.|3
+1910|A|Corée|Le Japon annexe la Corée|L'occupation durera 35 ans.|4
+1910|F|Afrique du Sud|Création de l'Union sud-africaine|La majorité noire est exclue du pouvoir.|4
+1911|O|Antarctique|Amundsen atteint le pôle Sud|Il devance l'équipe de Scott de cinq semaines.|2
+1911|M|Pérou|Hiram Bingham révèle Machu Picchu au monde|Des paysans vivaient déjà sur place.|2
+1911|A|Chine|Révolution chinoise de Wuchang|Elle met fin à plus de deux mille ans d'empire.|3
+1912|M|Atlantique Nord|Naufrage du Titanic|Environ 1500 personnes périssent.|1
+1912|F|Afrique du Sud|Fondation de l'ANC|Le parti mènera la lutte contre l'apartheid.|3
+1913|A|Inde|Tagore reçoit le prix Nobel de littérature|Il est le premier lauréat non européen.|4
+1914|E|Bosnie|Attentat de Sarajevo|L'assassinat de François-Ferdinand mène à la Première Guerre mondiale.|1
+1914|M|Panama|Ouverture du canal de Panama|Il évite le long détour par le cap Horn.|2
+1915|P|Empire ottoman|Début du génocide arménien|Plus d'un million d'Arméniens sont tués.|2
+1916|E|France|Bataille de Verdun|Elle dure dix mois.|1
+1916|P|Arabie|Grande Révolte arabe contre les Ottomans|Lawrence d'Arabie y prend part.|3
+1917|E|Russie|Révolution d'Octobre|Les bolcheviks de Lénine prennent le pouvoir.|1
+1917|M|États-Unis|Les États-Unis entrent dans la Première Guerre mondiale|La guerre sous-marine allemande les y a poussés.|2
+1919|E|France|Signature du traité de Versailles|Il impose à l'Allemagne de lourdes réparations.|1
+1919|A|Inde|Massacre d'Amritsar|Les troupes britanniques tirent sur une foule désarmée.|4
+1919|A|Chine|Mouvement du 4 Mai|Les étudiants protestent contre le traité de Versailles.|4
+1920|M|États-Unis|Début de la Prohibition|Elle fait la fortune des gangsters.|2
+1920|E|Suisse|Première réunion de la Société des Nations|Son siège est à Genève.|3
+1921|F|Maroc|Bataille d'Anoual|Abd el-Krim inflige un désastre à l'armée espagnole.|4
+1922|F|Égypte|Découverte du tombeau de Toutânkhamon|Howard Carter y voit « des merveilles ».|1
+1922|E|Italie|Marche sur Rome de Mussolini|Le roi lui confie le gouvernement.|2
+1923|A|Japon|Grand séisme du Kanto|Tokyo et Yokohama sont ravagées par le feu.|4
+1923|P|Turquie|Mustafa Kemal proclame la République turque|Ankara devient la capitale.|2
+1924|A|Mongolie|Naissance de la République populaire de Mongolie|C'est le deuxième État communiste du monde.|4
+1925|P|Iran|Reza Khan fonde la dynastie Pahlavi|Il en devient le chah l'année suivante.|4
+1925|F|Afrique du Sud|Raymond Dart décrit l'enfant de Taung|Ce fossile d'australopithèque désigne l'Afrique comme berceau de l'humanité.|4
+1927|M|États-Unis et France|Lindbergh traverse l'Atlantique en solitaire|Son vol dure plus de 33 heures.|1
+1927|O|Australie|Canberra accueille le Parlement australien|La ville a été créée pour départager Sydney et Melbourne.|4
+1928|E|Royaume-Uni|Fleming découvre la pénicilline|Une moisissure a contaminé l'une de ses boîtes.|1
+1928|O|Australie|Premier vol transpacifique|Charles Kingsford Smith relie la Californie à Brisbane.|5
+1929|M|États-Unis|Krach de Wall Street|Il précipite la Grande Dépression.|1
+1930|A|Inde|Marche du sel de Gandhi|Il parcourt près de 390 kilomètres à pied.|1
+1930|M|Uruguay|Première Coupe du monde de football|Le pays hôte remporte la finale.|2
+1930|F|Éthiopie|Couronnement de Haïlé Sélassié|Les rastafariens verront en lui un messie.|3
+1931|M|New York|Inauguration de l'Empire State Building|Il a été construit en à peine plus d'un an.|1
+1931|A|Mandchourie|Le Japon envahit la Mandchourie|Il y crée l'État fantoche du Mandchoukouo.|3
+1932|P|Arabie|Fondation du royaume d'Arabie saoudite|Le pétrole y sera découvert six ans plus tard.|4
+1932|O|Australie|Inauguration du Harbour Bridge de Sydney|Les habitants le surnomment « le cintre ».|4
+1933|E|Allemagne|Hitler devient chancelier|Il instaure une dictature en quelques mois.|1
+1933|M|États-Unis|Roosevelt lance le New Deal|Il veut sortir le pays de la crise.|2
+1934|A|Chine|Début de la Longue Marche|Mao s'y impose à la tête des communistes.|2
+1935|F|Éthiopie|L'Italie envahit l'Éthiopie|La Société des Nations se montre impuissante.|3
+1936|E|Espagne|Début de la guerre d'Espagne|Elle fera environ un demi-million de morts.|1
+1936|E|France|Victoire du Front populaire|Les salariés obtiennent deux semaines de congés payés.|1
+1936|M|États-Unis|Mise en service du barrage Hoover|Il alimente en électricité le sud-ouest du pays.|4
+1937|A|Chine|Massacre de Nankin|L'armée japonaise tue des dizaines, voire des centaines de milliers de civils.|3
+1937|M|New Jersey|Incendie du dirigeable Hindenburg|Il met fin à l'ère des grands dirigeables.|2
+1938|P|Arabie saoudite|Découverte du pétrole à Dammam|Le royaume détient d'immenses réserves.|4
+1938|E|Allemagne|Nuit de Cristal|Synagogues et commerces juifs sont saccagés.|2
+1939|E|Pologne|Invasion de la Pologne|Elle déclenche la Seconde Guerre mondiale en Europe.|1
+1940|E|Royaume-Uni|Bataille d'Angleterre|La Royal Air Force tient tête à la Luftwaffe.|2
+1940|M|Mexique|Assassinat de Trotski à Mexico|Un agent de Staline le frappe avec un piolet.|2
+1941|O|Hawaï|Attaque de Pearl Harbor|Les États-Unis entrent en guerre le lendemain.|1
+1941|F|Éthiopie|Haïlé Sélassié rentre à Addis-Abeba|Les Italiens ont été chassés avec l'aide britannique.|4
+1942|F|Égypte|Seconde bataille d'El-Alamein|Montgomery repousse Rommel.|2
+1942|O|Îles Salomon|Début de la bataille de Guadalcanal|C'est la première grande offensive alliée dans le Pacifique.|3
+1943|E|Russie|Fin de la bataille de Stalingrad|La 6e armée allemande capitule.|1
+1943|A|Inde|Famine du Bengale|Elle fait environ trois millions de morts.|4
+1944|E|France|Débarquement de Normandie|Plus de 150 000 soldats alliés débarquent en un jour.|1
+1944|M|États-Unis|Accords de Bretton Woods|Ils créent le FMI et la future Banque mondiale.|3
+1945|A|Japon|Bombardement atomique d'Hiroshima|Trois jours plus tard, Nagasaki est frappée à son tour.|1
+1945|M|États-Unis|Signature de la Charte des Nations unies|Elle est signée à San Francisco par 50 pays.|2
+1945|P|Monde arabe|Création de la Ligue arabe|Sept pays en sont les fondateurs.|4
+1946|M|Argentine|Juan Perón est élu président|Son épouse Evita devient une icône.|3
+1947|A|Inde et Pakistan|Indépendance et partition des Indes|Plus de dix millions de personnes sont déplacées.|1
+1947|F|Madagascar|Insurrection malgache|La répression coloniale fait des dizaines de milliers de victimes.|4
+1947|O|Polynésie|Le Kon-Tiki traverse le Pacifique|Thor Heyerdahl dérive 101 jours sur un radeau de balsa.|3
+1948|P|Israël|Création de l'État d'Israël|La première guerre israélo-arabe éclate aussitôt.|1
+1948|F|Afrique du Sud|L'apartheid devient politique officielle|Le Parti national vient de gagner les élections.|1
+1949|A|Chine|Proclamation de la République populaire de Chine|Mao s'adresse à la foule place Tian'anmen.|1
+1949|M|États-Unis|Création de l'OTAN|Douze pays signent le traité à Washington.|2
+1950|A|Corée|Début de la guerre de Corée|Elle s'achèvera par un armistice, sans traité de paix.|2
+1951|F|Libye|Indépendance de la Libye|Idris Ier devient roi d'un pays encore très pauvre.|4
+1951|O|Pacifique|Signature du pacte ANZUS|Il lie Australie, Nouvelle-Zélande et États-Unis.|5
+1952|F|Kenya|Révolte des Mau Mau|Londres proclame l'état d'urgence.|4
+1952|F|Égypte|Les Officiers libres renversent le roi Farouk|Nasser s'imposera bientôt.|3
+1953|A|Népal|Première ascension de l'Everest|Hillary et Tenzing atteignent le sommet le 29 mai.|1
+1953|E|Royaume-Uni|Description de la double hélice de l'ADN|Les clichés de Rosalind Franklin furent décisifs.|2
+1953|P|Iran|Renversement du Premier ministre Mossadegh|La CIA et les services britanniques ont orchestré le coup.|4
+1954|A|Vietnam|Bataille de Diên Biên Phu|La France quitte l'Indochine.|1
+1954|F|Algérie|Début de la guerre d'Algérie|Elle éclate le jour de la Toussaint.|1
+1954|M|États-Unis|La Cour suprême condamne la ségrégation scolaire|C'est l'arrêt Brown v. Board of Education.|3
+1955|A|Indonésie|Conférence de Bandung|Vingt-neuf pays d'Asie et d'Afrique s'y affirment.|3
+1955|M|Alabama|Rosa Parks refuse de céder sa place|Le boycott des bus de Montgomery durera un an.|1
+1956|E|Hongrie|Insurrection de Budapest|Les chars soviétiques écrasent la révolte.|2
+1956|F|Égypte|Nasser nationalise le canal de Suez|La crise humilie Londres et Paris.|2
+1956|O|Australie|Jeux olympiques de Melbourne|Ce sont les premiers organisés dans l'hémisphère Sud.|3
+1957|E|URSS|Lancement de Spoutnik|C'est le premier satellite artificiel.|1
+1957|F|Ghana|Indépendance du Ghana|Kwame Nkrumah est une figure du panafricanisme.|3
+1957|E|Italie|Signature du traité de Rome|Six pays créent la Communauté économique européenne.|1
+1959|M|Cuba|Victoire de la révolution cubaine|Fidel Castro entre à La Havane.|1
+1959|A|Tibet|Fuite du dalaï-lama en Inde|Il s'installera à Dharamsala.|2
+1959|O|Antarctique|Traité sur l'Antarctique|Le continent est réservé à la paix et à la science.|4
+1960|F|Afrique|« Année de l'Afrique »|Dix-sept pays du continent deviennent indépendants.|3
+1960|M|Brésil|Inauguration de Brasilia|Cette capitale moderniste a été bâtie en moins de quatre ans.|2
+1960|M|Chili|Séisme géant de Valdivia|Sa magnitude de 9,5 reste un record.|3
+1961|E|URSS|Youri Gagarine, premier homme dans l'espace|Il fait le tour de la Terre en 108 minutes.|1
+1961|E|Allemagne|Construction du mur de Berlin|Il sépare la ville pendant 28 ans.|1
+1962|M|Cuba|Crise des missiles de Cuba|Le monde frôle la guerre nucléaire pendant treize jours.|1
+1962|F|Algérie|Indépendance de l'Algérie|Elle suit les accords d'Évian.|1
+1962|O|Samoa|Indépendance des Samoa occidentales|C'est la première nation du Pacifique insulaire à y accéder au XXe siècle.|5
+1963|M|États-Unis|Martin Luther King prononce « I have a dream »|Environ 250 000 personnes l'écoutent à Washington.|1
+1963|F|Éthiopie|Création de l'Organisation de l'unité africaine|Son siège est à Addis-Abeba.|4
+1964|A|Japon|Jeux olympiques de Tokyo|Le Shinkansen est inauguré quelques jours avant.|3
+1964|F|Afrique du Sud|Nelson Mandela est condamné à perpétuité|Il passera 27 ans en détention.|2
+1965|A|Singapour|Indépendance de Singapour|La cité-État est séparée de la Malaisie.|3
+1966|A|Chine|Début de la Révolution culturelle|Les Gardes rouges s'en prennent aux « vieilleries ».|2
+1966|F|Sénégal|Festival mondial des arts nègres à Dakar|Senghor en est l'inspirateur.|4
+1967|P|Proche-Orient|Guerre des Six Jours|Israël occupe notamment la Cisjordanie et le Sinaï.|2
+1967|F|Afrique du Sud|Première greffe du cœur|Le chirurgien Christiaan Barnard opère au Cap.|2
+1967|O|Australie|Référendum en faveur des Aborigènes|Plus de 90 % des Australiens votent oui.|4
+1968|E|Tchécoslovaquie|Écrasement du Printemps de Prague|Les troupes du pacte de Varsovie envahissent le pays.|2
+1968|A|Vietnam|Offensive du Têt|Elle retourne l'opinion américaine contre la guerre.|3
+1969|M|États-Unis|Premiers pas sur la Lune|Environ 600 millions de téléspectateurs y assistent.|1
+1969|F|Libye|Coup d'État de Kadhafi|Il n'a que 27 ans.|3
+1970|A|Bangladesh|Cyclone de Bhola|Il tue au moins 300 000 personnes.|4
+1971|A|Bangladesh|Indépendance du Bangladesh|Elle est arrachée au terme de neuf mois de guerre.|3
+1971|P|Golfe Persique|Création des Émirats arabes unis|Six émirats s'unissent, bientôt rejoints par un septième.|4
+1972|M|États-Unis|Scandale du Watergate|Nixon démissionnera deux ans plus tard.|1
+1972|E|Allemagne|Prise d'otages aux Jeux olympiques de Munich|Onze membres de l'équipe israélienne sont tués.|2
+1973|M|Chili|Coup d'État de Pinochet|Le président Allende meurt dans le palais présidentiel.|2
+1973|O|Australie|Inauguration de l'Opéra de Sydney|Le chantier a duré quatorze ans.|2
+1973|P|Moyen-Orient|Premier choc pétrolier|Le prix du baril quadruple en quelques mois.|1
+1974|E|Portugal|Révolution des Œillets|Des fleurs sont glissées dans les fusils des soldats.|2
+1974|A|Chine|Découverte de l'armée de terre cuite|Des paysans creusaient un puits près de Xi'an.|2
+1974|F|Éthiopie|Découverte de Lucy|Son nom vient d'une chanson des Beatles.|1
+1975|A|Vietnam|Chute de Saïgon|La guerre du Vietnam est terminée.|2
+1975|O|Papouasie-Nouvelle-Guinée|Indépendance de la Papouasie-Nouvelle-Guinée|On y parle plus de 800 langues.|4
+1976|F|Afrique du Sud|Soulèvement de Soweto|Des écoliers refusent l'enseignement en afrikaans.|3
+1976|M|Canada|Jeux olympiques de Montréal|Nadia Comaneci y obtient la note parfaite de 10.|2
+1978|A|Chine|Deng Xiaoping lance les réformes économiques|La Chine s'ouvre aux investissements.|3
+1978|E|Royaume-Uni|Naissance du premier « bébé-éprouvette »|Louise Brown voit le jour en Angleterre.|3
+1979|P|Iran|Révolution islamique d'Iran|L'ayatollah Khomeini rentre d'exil.|1
+1979|M|Nicaragua|Victoire des sandinistes au Nicaragua|La dictature des Somoza s'effondre.|4
+1980|F|Zimbabwe|Indépendance du Zimbabwe|Bob Marley chante lors de la cérémonie.|3
+1980|E|Pologne|Naissance de Solidarność|Lech Walesa dirige la grève des chantiers de Gdansk.|2
+1980|P|Iran et Irak|Début de la guerre Iran-Irak|Elle durera huit ans.|3
+1982|M|Malouines|Guerre des Malouines|L'Argentine est battue par le Royaume-Uni en dix semaines.|2
+1983|F|Burkina Faso|Thomas Sankara prend le pouvoir|Il rebaptisera le pays « terre des hommes intègres ».|3
+1984|A|Inde|Catastrophe industrielle de Bhopal|Une fuite de gaz toxique tue des milliers de personnes.|3
+1984|M|États-Unis|Apple lance le Macintosh|Il popularise la souris et les fenêtres.|2
+1985|O|Nouvelle-Zélande|Sabotage du Rainbow Warrior|Les services secrets français coulent le navire de Greenpeace.|2
+1985|E|URSS|Gorbatchev arrive au pouvoir|Il lancera la perestroïka et la glasnost.|1
+1985|M|Colombie|Éruption du Nevado del Ruiz|Une coulée de boue engloutit la ville d'Armero.|4
+1986|E|Ukraine|Catastrophe nucléaire de Tchernobyl|Un nuage radioactif survole l'Europe.|1
+1986|A|Philippines|Révolution du Pouvoir du peuple aux Philippines|Le dictateur Marcos s'enfuit.|4
+1988|A|Corée du Sud|Jeux olympiques de Séoul|Ils accompagnent la démocratisation du pays.|3
+1989|E|Allemagne|Chute du mur de Berlin|Elle suit une annonce confuse à la télévision.|1
+1989|A|Chine|Répression de la place Tian'anmen|Un homme seul fait face à une colonne de chars.|1
+1990|F|Afrique du Sud|Libération de Nelson Mandela|Les images font le tour du monde.|1
+1990|M|États-Unis|Lancement du télescope spatial Hubble|Son miroir défectueux sera corrigé en orbite.|2
+1990|F|Namibie|Indépendance de la Namibie|Elle était administrée par l'Afrique du Sud.|4
+1991|E|URSS|Dissolution de l'Union soviétique|Quinze États indépendants lui succèdent.|1
+1991|P|Golfe Persique|Opération Tempête du désert|Une coalition libère le Koweït.|2
+1991|A|Philippines|Éruption du Pinatubo|Elle refroidit la planète d'environ un demi-degré.|3
+1992|M|Brésil|Sommet de la Terre de Rio|Plus de 100 chefs d'État y participent.|2
+1992|E|Bosnie|Début du siège de Sarajevo|Il durera près de quatre ans.|2
+1992|O|Australie|Arrêt Mabo|La justice reconnaît les droits fonciers aborigènes.|5
+1993|P|Proche-Orient|Accords d'Oslo|Rabin et Arafat se serrent la main à Washington.|2
+1994|F|Rwanda|Génocide des Tutsi|Au moins 800 000 personnes sont tuées en cent jours.|1
+1994|E|Royaume-Uni et France|Inauguration du tunnel sous la Manche|Il est long d'une cinquantaine de kilomètres.|2
+1994|M|Mexique|Soulèvement zapatiste au Chiapas|Il éclate le jour de l'entrée en vigueur de l'ALENA.|3
+1995|A|Japon|Séisme de Kobe|Plus de 6000 personnes perdent la vie.|3
+1995|F|Afrique du Sud|Les Springboks gagnent la Coupe du monde de rugby|Mandela remet le trophée vêtu du maillot vert.|2
+1996|E|Écosse|Naissance de la brebis Dolly|C'est le premier mammifère cloné à partir d'une cellule adulte.|1
+1996|A|Afghanistan|Les talibans prennent Kaboul|Leur premier régime durera cinq ans.|2
+1997|A|Hong Kong|Rétrocession de Hong Kong à la Chine|Plus de 150 ans de présence britannique s'achèvent.|2
+1997|M|États-Unis et Mars|Le robot Sojourner roule sur Mars|C'est le premier véhicule à explorer la planète.|4
+1998|M|États-Unis|Fondation de Google|L'entreprise débute dans un garage californien.|1
+1998|E|France|La France gagne sa première Coupe du monde de football|Zidane marque deux buts en finale.|1
+1999|O|Australie|Les Australiens rejettent la république|Le roi ou la reine britannique reste chef de l'État.|4
+1999|E|Europe|Création de l'euro|La monnaie est d'abord utilisée sans pièces ni billets.|1
+2000|O|Australie|Jeux olympiques de Sydney|Cathy Freeman y allume la flamme et gagne le 400 mètres.|2
+2000|A|Corée|Premier sommet entre les deux Corées|Kim Dae-jung recevra le Nobel de la paix.|4

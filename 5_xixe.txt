@@ -1,0 +1,140 @@
+1801|A|Corée|Persécution des catholiques en Corée|Des centaines de fidèles sont exécutés sous le régime Joseon.|5
+1802|A|Vietnam|Gia Long unifie le Vietnam|Il fonde la dynastie Nguyen, installée à Hué.|4
+1803|M|États-Unis|La France vend la Louisiane aux États-Unis|Le jeune pays double sa superficie pour 15 millions de dollars.|2
+1804|E|France|Napoléon devient empereur des Français|Il se couronne lui-même à Notre-Dame.|1
+1804|M|Haïti|Indépendance d'Haïti|C'est le premier État né d'une révolte d'esclaves victorieuse.|2
+1804|F|Nigeria|Djihad d'Ousmane dan Fodio|Il aboutit à la création du califat de Sokoto.|5
+1805|F|Égypte|Méhémet Ali devient gouverneur de l'Égypte|Il engage la modernisation du pays.|3
+1805|E|Moravie|Bataille d'Austerlitz|Napoléon bat les empereurs de Russie et d'Autriche.|1
+1807|E|Grande-Bretagne|Le Parlement britannique interdit la traite des Noirs|L'esclavage lui-même sera aboli en 1833.|2
+1808|M|Brésil|La cour du Portugal s'installe à Rio|Elle fuit les troupes de Napoléon.|3
+1808|O|Australie|Révolte du rhum à Sydney|Des soldats renversent le gouverneur Bligh, l'ancien capitaine du Bounty.|5
+1810|M|Mexique|Le « Cri de Dolores »|Le curé Hidalgo appelle à la révolte contre l'Espagne.|3
+1810|O|Hawaï|Kamehameha Ier unifie tout Hawaï|Le dernier roi indépendant de l'archipel se soumet.|4
+1812|E|Russie|Retraite de Russie|La Grande Armée est détruite par le froid, la faim et les combats.|1
+1812|M|États-Unis et Canada|Guerre entre États-Unis et Grande-Bretagne|Les Britanniques brûleront la Maison-Blanche en 1814.|3
+1814|O|Nouvelle-Zélande|Première mission chrétienne en Nouvelle-Zélande|Samuel Marsden prêche dans la baie des Îles.|5
+1815|A|Indonésie|Éruption du Tambora|Elle provoque une « année sans été » dans l'hémisphère Nord.|3
+1815|E|Belgique|Bataille de Waterloo|Napoléon est définitivement vaincu.|1
+1816|F|Afrique du Sud|Chaka devient chef des Zoulous|Il transforme un petit clan en puissance militaire.|3
+1816|M|Argentine|Indépendance de l'Argentine|Elle est proclamée au congrès de Tucumán.|3
+1818|M|Chili|Bataille de Maipú|San Martín assure l'indépendance du Chili.|5
+1819|A|Singapour|Raffles fonde le Singapour moderne|Le port franc britannique grandit très vite.|3
+1819|M|Colombie|Bataille de Boyacá|Bolívar libère la Nouvelle-Grenade.|4
+1820|O|Antarctique|Premières observations du continent antarctique|Le Russe Bellingshausen aperçoit la banquise côtière.|4
+1821|E|Grèce|Début de la guerre d'indépendance grecque|Elle passionne les romantiques européens.|2
+1821|M|Pérou|Proclamation de l'indépendance du Pérou|San Martín l'annonce à Lima.|4
+1822|M|Brésil|Indépendance du Brésil|Le prince Pierre devient empereur.|2
+1822|E|France|Champollion déchiffre les hiéroglyphes|La pierre de Rosette lui en donne la clé.|1
+1822|F|Liberia|Des Afro-Américains fondent Monrovia|La ville porte le nom du président James Monroe.|4
+1824|E|Autriche|Création de la Neuvième Symphonie de Beethoven|Le compositeur, sourd, n'entend pas les applaudissements.|2
+1824|A|Birmanie|Première guerre anglo-birmane|Elle ouvre la Birmanie à la colonisation.|5
+1825|E|Angleterre|Premier chemin de fer public à vapeur|La ligne relie Stockton à Darlington.|2
+1825|M|Bolivie|Indépendance de la Bolivie|Le pays prend le nom de Bolívar.|3
+1825|A|Java|Diponegoro soulève Java contre les Hollandais|La guerre fera environ 200 000 morts.|5
+1826|P|Empire ottoman|Suppression des janissaires|Mahmoud II élimine ce corps devenu incontrôlable.|4
+1827|E|France|Première photographie conservée de Niépce|La pose a duré plusieurs heures, peut-être plusieurs jours.|2
+1830|F|Algérie|Prise d'Alger par la France|Elle ouvre 132 ans de colonisation.|1
+1830|E|Belgique|Indépendance de la Belgique|Une émeute éclate après un opéra à Bruxelles.|2
+1830|M|États-Unis|Loi sur le déplacement des Indiens|Elle mènera à la « Piste des larmes » des Cherokees.|3
+1831|M|Virginie|Révolte d'esclaves de Nat Turner|Elle provoque un durcissement des lois esclavagistes.|4
+1831|E|Angleterre|Darwin embarque sur le Beagle|Le voyage autour du monde durera près de cinq ans.|2
+1831|A|Japon|Hokusai commence les Trente-six vues du mont Fuji|La Grande Vague en est l'image la plus célèbre.|2
+1835|O|Australie|Fondation de Melbourne|La ville connaîtra bientôt une ruée vers l'or.|3
+1835|F|Afrique du Sud|Début du Grand Trek|Des milliers de Boers quittent la colonie britannique du Cap.|3
+1836|M|Texas|Siège de Fort Alamo|Ses défenseurs sont tués par l'armée mexicaine.|2
+1837|E|Royaume-Uni|Victoria devient reine|Elle régnera plus de 63 ans.|1
+1837|M|Canada|Rébellion des Patriotes au Bas-Canada|Elle est écrasée par l'armée britannique.|4
+1839|A|Chine|Début de la première guerre de l'opium|La Chine a détruit les stocks des marchands anglais.|2
+1839|E|France|Daguerre dévoile le daguerréotype|La photographie devient accessible au public.|2
+1839|P|Empire ottoman|Début des réformes du Tanzimat|L'égalité des sujets devant la loi est proclamée.|5
+1840|O|Nouvelle-Zélande|Traité de Waitangi|Ses versions anglaise et maorie diffèrent sur la souveraineté.|3
+1842|A|Chine|Traité de Nankin|Hong Kong est cédée aux Britanniques.|3
+1842|O|Polynésie|La France établit son protectorat sur Tahiti|La reine Pomare IV proteste en vain.|4
+1842|A|Afghanistan|Désastre britannique de la retraite de Kaboul|Presque toute la colonne de 16 000 personnes périt.|4
+1844|M|États-Unis|Premier message télégraphique de Morse|Il relie Washington à Baltimore.|2
+1844|F|Maroc|Bataille d'Isly|La France bat le sultan, allié d'Abd el-Kader.|4
+1845|E|Irlande|Début de la Grande Famine irlandaise|Un million de personnes meurent, autant émigrent.|2
+1846|M|Mexique|Guerre américano-mexicaine|Le Mexique y perdra environ la moitié de son territoire.|3
+1847|F|Liberia|Indépendance du Liberia|C'est la première république moderne d'Afrique.|3
+1848|E|Europe|Printemps des peuples|Des révolutions éclatent de Paris à Vienne.|2
+1848|M|Californie|Découverte d'or en Californie|Des centaines de milliers de migrants affluent.|1
+1848|E|Allemagne|Marx et Engels publient le Manifeste du parti communiste|Le texte paraît d'abord à Londres.|1
+1850|A|Chine|Début de la révolte des Taiping|Elle causera au moins vingt millions de morts.|4
+1851|O|Australie|Ruée vers l'or en Australie|La population du Victoria est multipliée par sept en dix ans.|3
+1851|E|Royaume-Uni|Première Exposition universelle à Londres|Le Crystal Palace accueille six millions de visiteurs.|2
+1851|M|États-Unis|Melville publie Moby Dick|Le roman est d'abord un échec commercial.|2
+1853|A|Japon|Les « navires noirs » de Perry arrivent au Japon|Les États-Unis exigent l'ouverture du pays.|3
+1853|O|Nouvelle-Calédonie|La France annexe la Nouvelle-Calédonie|Elle y installera un bagne.|3
+1853|E|Crimée|Début de la guerre de Crimée|Florence Nightingale y révolutionne les soins infirmiers.|3
+1855|F|Afrique australe|Livingstone décrit les chutes Victoria|Leur nom local signifie « la fumée qui gronde ».|2
+1855|F|Éthiopie|Téwodros II devient empereur d'Éthiopie|Il cherche à réunifier et moderniser le pays.|4
+1857|A|Inde|Révolte des cipayes|La Couronne britannique prend ensuite le contrôle direct de l'Inde.|3
+1857|E|France|Flaubert publie Madame Bovary|L'auteur est jugé pour outrage aux mœurs, puis acquitté.|2
+1859|E|Royaume-Uni|Darwin publie L'Origine des espèces|Le premier tirage est épuisé dès la mise en vente.|1
+1859|F|Égypte|Début du percement du canal de Suez|Des dizaines de milliers d'ouvriers y travaillent.|2
+1859|M|Pennsylvanie|Premier puits de pétrole moderne|Le « colonel » Drake trouve l'or noir à 21 mètres.|3
+1861|M|États-Unis|Début de la guerre de Sécession|Elle fera plus de 600 000 morts.|1
+1861|E|Russie|Abolition du servage en Russie|Plus de vingt millions de paysans deviennent libres.|2
+1861|E|Italie|Proclamation du royaume d'Italie|Rome n'en fait pas encore partie.|1
+1863|A|Cambodge|Protectorat français sur le Cambodge|Le roi Norodom espère échapper au Siam et au Vietnam.|4
+1863|E|Suisse|Naissance de la Croix-Rouge|Henry Dunant a été bouleversé par Solférino.|2
+1863|M|États-Unis|Bataille de Gettysburg|C'est la plus meurtrière de la guerre de Sécession.|3
+1864|M|Mexique|Maximilien de Habsbourg devient empereur du Mexique|Il sera fusillé trois ans plus tard.|3
+1865|M|États-Unis|Assassinat d'Abraham Lincoln|Il est abattu au théâtre par un acteur sudiste.|1
+1865|E|Royaume-Uni|Lewis Carroll publie Alice au pays des merveilles|L'histoire fut d'abord racontée lors d'une promenade en barque.|2
+1867|M|Canada|Naissance de la Confédération canadienne|Quatre provinces s'unissent.|3
+1867|F|Afrique du Sud|Premier diamant découvert en Afrique du Sud|Un adolescent l'a ramassé près du fleuve Orange.|4
+1868|A|Japon|Restauration de Meiji|Le Japon s'industrialise à marche forcée.|2
+1869|F|Égypte|Inauguration du canal de Suez|L'impératrice Eugénie est l'invitée d'honneur.|1
+1869|M|États-Unis|Achèvement du premier chemin de fer transcontinental|Un clou d'or est posé dans l'Utah.|3
+1869|E|Russie|Mendeleïev publie son tableau périodique|Il laisse des cases vides pour les éléments à découvrir.|2
+1871|E|Allemagne|Proclamation de l'Empire allemand|La cérémonie a lieu dans la galerie des Glaces, à Versailles.|1
+1871|F|Tanzanie|Stanley retrouve Livingstone|« Docteur Livingstone, je présume ? »|2
+1871|A|Japon|Abolition des domaines féodaux japonais|Des préfectures les remplacent.|5
+1872|M|États-Unis|Création du parc national de Yellowstone|C'est le premier parc national du monde.|2
+1874|O|Fidji|Les Fidji deviennent une colonie britannique|Des travailleurs indiens y seront envoyés pour la canne à sucre.|4
+1874|E|France|Première exposition impressionniste|Le tableau Impression, soleil levant inspire un sobriquet moqueur.|2
+1876|M|États-Unis|Graham Bell brevète le téléphone|Son concurrent Elisha Gray dépose un dossier le même jour.|1
+1876|M|Montana|Bataille de Little Bighorn|Sioux et Cheyennes anéantissent les troupes de Custer.|2
+1876|P|Empire ottoman|Première Constitution ottomane|Le sultan Abdülhamid II la suspendra vite.|5
+1877|A|Japon|Rébellion de Satsuma|Saigo Takamori est vu comme « le dernier samouraï ».|3
+1877|A|Inde|Victoria est proclamée impératrice des Indes à Delhi|Une terrible famine frappe alors le sud du pays.|4
+1879|F|Afrique du Sud|Bataille d'Isandhlwana|Les Zoulous infligent une lourde défaite aux Britanniques.|3
+1879|M|États-Unis|Edison présente son ampoule à incandescence|Elle brille pendant plus de treize heures.|1
+1879|M|Pérou, Bolivie et Chili|Début de la guerre du Pacifique|La Bolivie y perdra son accès à la mer.|4
+1880|O|Australie|Pendaison du hors-la-loi Ned Kelly|Il portait une armure de métal lors de son dernier combat.|3
+1881|E|Russie|Assassinat du tsar Alexandre II|Il avait échappé à plusieurs attentats.|3
+1881|F|Soudan|Révolte du Mahdi au Soudan|Khartoum tombera en 1885.|4
+1882|E|Espagne|Début du chantier de la Sagrada Família|Gaudí en reprend la direction un an plus tard.|2
+1882|F|Égypte|Les Britanniques occupent l'Égypte|Ils contrôlent ainsi le canal de Suez.|4
+1883|A|Indonésie|Éruption du Krakatoa|L'explosion est entendue à près de 5000 kilomètres.|2
+1884|E|Allemagne|Ouverture de la conférence de Berlin|Les puissances fixent les règles du partage de l'Afrique.|3
+1884|A|Chine et Vietnam|Guerre franco-chinoise pour le Tonkin|La France impose sa domination sur le Vietnam.|4
+1885|E|France|Pasteur vaccine contre la rage|Le jeune Joseph Meister est sauvé.|1
+1885|A|Inde|Fondation du Congrès national indien|Il mènera le pays à l'indépendance.|4
+1886|M|New York|Inauguration de la statue de la Liberté|La structure est signée Gustave Eiffel.|1
+1886|F|Afrique du Sud|Ruée vers l'or du Witwatersrand|Johannesburg naît en quelques mois.|4
+1886|O|Nouvelle-Zélande|Éruption du mont Tarawera|Les célèbres terrasses roses et blanches disparaissent.|5
+1888|M|Brésil|Abolition de l'esclavage au Brésil|Il est le dernier pays d'Amérique à le faire.|2
+1888|O|Île de Pâques|Le Chili annexe l'île de Pâques|Elle est à plus de 3500 kilomètres de ses côtes.|4
+1889|E|France|Inauguration de la tour Eiffel|Elle devait être démontée au bout de vingt ans.|1
+1889|F|Éthiopie|Ménélik II devient empereur d'Éthiopie|Il fait d'Addis-Abeba sa capitale.|4
+1890|M|Dakota du Sud|Massacre de Wounded Knee|L'armée tue des centaines de Lakotas.|3
+1891|E|Russie|Début du chantier du Transsibérien|La ligne dépassera 9000 kilomètres.|2
+1893|O|Nouvelle-Zélande|Les Néo-Zélandaises obtiennent le droit de vote|C'est le premier pays autonome à l'accorder.|3
+1893|E|Norvège|Munch peint Le Cri|Il en réalisera plusieurs versions.|1
+1894|A|Corée et Chine|Début de la guerre sino-japonaise|La victoire du Japon bouleverse l'équilibre asiatique.|3
+1894|E|France|Arrestation du capitaine Dreyfus|L'affaire divisera la France pendant douze ans.|1
+1895|E|France|Première séance publique du Cinématographe Lumière|Elle se tient au Grand Café, à Paris.|1
+1895|M|Cuba|Soulèvement de Cuba contre l'Espagne|Le poète José Martí y meurt au combat.|4
+1896|F|Éthiopie|Bataille d'Adoua|L'Éthiopie bat l'Italie et garde son indépendance.|3
+1896|E|Grèce|Premiers Jeux olympiques modernes|Le berger Spyridon Louis gagne le marathon.|1
+1896|A|Philippines|Révolution philippine contre l'Espagne|L'écrivain José Rizal est exécuté.|4
+1897|M|Canada|Ruée vers l'or du Klondike|Environ 100 000 chercheurs partent vers le Yukon.|2
+1898|A|Chine|Réforme des Cent Jours|L'impératrice douairière Cixi y met fin brutalement.|5
+1898|F|Soudan|Crise de Fachoda|Français et Britanniques frôlent la guerre.|3
+1898|E|France|Pierre et Marie Curie découvrent le radium|Quelques mois plus tôt, ils avaient identifié le polonium.|1
+1899|F|Afrique du Sud|Début de la seconde guerre des Boers|Les Britanniques y ouvrent des camps de concentration.|3
+1900|A|Chine|Siège des légations par les Boxers à Pékin|Huit puissances envoient une armée.|3
+1900|E|Autriche|Freud publie L'Interprétation du rêve|L'ouvrage, paru fin 1899, est daté de 1900.|2

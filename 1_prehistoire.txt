@@ -1,0 +1,82 @@
+# année|zone|région|titre|explication|difficulté 1 à 5 ; ~ = approximatif ; BPn = il y a n ans
+BP1800000|P|Caucase (Géorgie)|Des humains s'installent à Dmanissi|Les plus anciens fossiles humains bien attestés hors d'Afrique.|4
+BP1800000|F|Tanzanie|Homo habilis taille des outils à Olduvai|Des galets grossièrement taillés, dits oldowayens, servent à dépecer des carcasses.|3
+BP400000|E|Sud de la France|Campement de chasseurs à Terra Amata, à Nice|Le site a livré des traces de foyers parmi les plus anciennes d'Europe.|4
+BP400000|P|Levant|Feux répétés dans la grotte de Qesem|Un foyer central y est utilisé de façon régulière pour cuire la viande.|5
+BP400000|A|Chine|Homo erectus occupe la grotte de Zhoukoudian|« L'Homme de Pékin » fréquente ce site par intermittence pendant des centaines de milliers d'années.|3
+BP300000|F|Maroc|Premiers Homo sapiens connus à Djebel Irhoud|Ces fossiles ont fait reculer de 100 000 ans l'âge attesté de notre espèce.|3
+BP300000|E|Allemagne|Lances en bois de Schöningen|Ces épieux d'épicéa prouvent une chasse organisée au cheval bien avant Homo sapiens en Europe.|4
+BP300000|A|Chine orientale|Des humains aux traits mêlés vivent à Hualongdong|Leurs fossiles combinent caractères archaïques et traits proches des nôtres.|5
+BP100000|P|Levant|Sépultures de Qafzeh et de Skhul|Parmi les plus anciennes tombes volontaires connues, certaines avec offrandes.|4
+BP100000|F|Afrique du Sud|Atelier de peinture à l'ocre de Blombos|Des coquilles d'ormeau y servaient de godets pour mélanger les pigments.|5
+BP75000|F|Afrique du Sud|Gravures géométriques sur ocre à Blombos|Ces croisillons comptent parmi les plus anciens motifs abstraits connus.|4
+BP75000|A|Sumatra|Super-éruption du volcan Toba|C'est l'une des plus grandes éruptions des deux derniers millions d'années.|3
+BP65000|O|Nord de l'Australie|Occupation de l'abri de Madjedbebe|Ce site, à la datation débattue, serait le plus ancien peuplement connu d'Australie.|4
+BP65000|F|Afrique du Sud|Industries de Howiesons Poort|Les artisans y fabriquent de petites lames emmanchées à l'aide de colles.|5
+BP45000|A|Célèbes (Indonésie)|Un cochon sauvage est peint à Leang Tedongnge|C'est l'une des plus anciennes peintures figuratives connues au monde.|4
+BP45000|E|Bulgarie|Homo sapiens s'installe à Bacho Kiro|Il côtoie alors les derniers Néandertaliens d'Europe.|5
+BP40000|E|Allemagne|Sculpture de l'Homme-lion|Cette figurine en ivoire de mammouth mêle un corps humain et une tête de félin.|3
+BP40000|O|Australie|Sépultures rituelles du lac Mungo|On y trouve l'une des plus anciennes crémations connues.|4
+BP40000|A|Chine|L'homme de Tianyuan vit près de l'actuel Pékin|Son ADN le rattache déjà aux populations d'Asie orientale.|5
+BP36000|E|Ardèche (France)|Peintures de la grotte Chauvet|Lions, rhinocéros et ours y sont dessinés avec une maîtrise étonnante.|2
+BP36000|P|Caucase (Géorgie)|Fibres de lin tressées de Dzudzuana|Certaines de ces fibres étaient teintes : c'est l'un des plus anciens textiles connus.|5
+BP30000|E|Italie|Farine de plantes sauvages à Bilancino|Des meules portent des grains d'amidon : on fait de la farine bien avant l'agriculture.|5
+BP30000|O|Australie|Pierres à moudre de Cuddie Springs|Elles auraient servi à broyer des graines sauvages dans un milieu de plus en plus sec.|5
+BP27000|F|Namibie|Plaquettes peintes de la grotte Apollo 11|Elles portent parmi les plus anciennes images figuratives d'Afrique.|4
+BP27000|E|Provence (France)|Mains négatives de la grotte Cosquer|L'entrée de cette grotte ornée est aujourd'hui sous 37 mètres d'eau.|2
+BP23000|P|Lac de Tibériade|Huttes de cueilleurs à Ohalo II|Les habitants y récoltent déjà des céréales sauvages.|5
+BP23000|M|Nouveau-Mexique|Empreintes de pas humains de White Sands|Elles reculeraient de plusieurs millénaires l'arrivée humaine en Amérique.|3
+BP23000|A|Okinawa (Japon)|Hameçons en coquillage de Sakitari|Ils figurent parmi les plus anciens hameçons connus.|5
+BP20000|A|Chine du Sud|Premières poteries de Xianrendong|La céramique y précède l'agriculture de près de dix millénaires.|4
+BP20000|F|Congo|L'os d'Ishango est couvert d'encoches|On y voit souvent un très ancien système de comptage.|3
+BP20000|E|Sud-ouest de l'Europe|Les Solutréens cousent avec des aiguilles à chas|Des vêtements ajustés aident à supporter le maximum glaciaire.|4
+BP17000|E|Dordogne (France)|Peintures de Lascaux|La salle des Taureaux abrite des aurochs de plus de cinq mètres.|1
+BP17000|O|Kimberley (Australie)|Peinture d'un kangourou sur un abri rocheux|Des nids de guêpes fossilisés ont permis de dater cette image de deux mètres.|4
+BP16000|A|Japon|Poteries d'Odai Yamamoto|Elles marquent les débuts de la longue culture Jomon.|5
+BP16000|M|Idaho|Campement de Cooper's Ferry|Des outils y attestent une présence humaine antérieure à la culture Clovis.|5
+BP15000|E|Ukraine|Huttes en os de mammouth de Mejyritch|Des dizaines de mâchoires et de défenses forment l'ossature des maisons.|3
+BP15000|F|Maroc|Nécropole de la grotte des Pigeons, à Taforalt|C'est l'un des plus anciens cimetières connus, avec plus de trente défunts.|5
+BP14500|M|Chili|Campement de Monte Verde|Bois, cordages et algues y prouvent un peuplement très ancien du sud du continent.|4
+BP14500|P|Jordanie|Cuisson de galettes à Shubayqa|Les plus anciennes miettes de pain connues précèdent l'agriculture de 4000 ans.|4
+BP14500|E|Cantabrie (Espagne)|Bisons polychromes d'Altamira|Leur authenticité fut contestée pendant plus de vingt ans.|2
+~-11000|M|Amérique du Nord|Pointes de lance de la culture Clovis|Leur cannelure caractéristique facilite la fixation sur la hampe.|3
+~-11000|P|Syrie|Culture du seigle à Abu Hureyra|Ces villageois auraient été parmi les premiers à cultiver des céréales.|4
+~-9500|P|Anatolie|Piliers sculptés de Göbekli Tepe|Des chasseurs-cueilleurs élèvent des monolithes de plusieurs tonnes ornés d'animaux.|2
+~-9500|F|Mali|Poteries d'Ounjougou|La céramique est inventée en Afrique indépendamment du Proche-Orient.|5
+~-9500|E|Oural|L'idole en bois de Chiguir|Haute de plusieurs mètres, c'est la plus ancienne sculpture en bois connue.|5
+~-8000|P|Cisjordanie|Tour et muraille de Jéricho|La tour de huit mètres compte parmi les premières constructions monumentales.|3
+~-8000|M|Mexique|Domestication de la courge à Guilá Naquitz|C'est la première plante cultivée connue de Mésoamérique.|3
+~-8000|E|Pays-Bas|Pirogue de Pesse|Creusée dans un tronc de pin, c'est la plus ancienne embarcation connue.|4
+~-8000|F|Kenya|Massacre de Nataruk|Au bord d'un lac disparu, 27 personnes meurent dans un affrontement entre groupes.|5
+~-8000|A|Bassin du Yangzi|Débuts de la culture du riz|Sa domestication complète demandera ensuite plusieurs millénaires.|3
+~-7000|A|Chine|Flûtes en os de grue de Jiahu|Certaines sont encore jouables aujourd'hui.|4
+~-7000|O|Nouvelle-Guinée|Premiers jardins dans le marais de Kuk|L'agriculture y naît de façon indépendante, avec le taro et la banane.|4
+~-7000|P|Anatolie|Le grand village de Çatalhöyük|On entre par le toit dans des maisons serrées les unes contre les autres.|3
+~-7000|E|Grèce|Premiers villages d'agriculteurs d'Europe|Blé, orge, moutons et chèvres arrivent d'Anatolie.|2
+~-7000|M|Mexique|Domestication du maïs dans la vallée du Balsas|Il descend d'une herbe sauvage aux épis minuscules, la téosinte.|2
+~-7000|F|Sud de l'Égypte|Campements de pasteurs à Nabta Playa|Le Sahara est alors une savane parsemée de lacs.|4
+~-6000|F|Nigeria|Pirogue de Dufuna|C'est le plus ancien bateau connu d'Afrique.|5
+~-6000|P|Caucase (Géorgie)|Premières traces de vin de raisin|Des résidus en ont été trouvés au fond de grandes jarres.|3
+~-6000|A|Chine orientale|Pirogue de Kuahuqiao|Elle a été retrouvée avec ses pagaies près de Hangzhou.|5
+~-6000|M|Andes|Domestication de la pomme de terre|Les paysans andins en créeront des milliers de variétés.|2
+~-6000|E|Serbie|Sculptures d'hommes-poissons de Lepenski Vir|Elles ornent des maisons trapézoïdales au bord du Danube.|5
+~-5000|A|Bas-Yangzi|Village de riziculteurs de Hemudu|Ses maisons de bois sur pilotis utilisent déjà tenons et mortaises.|5
+~-5000|M|Désert d'Atacama|Momies de la culture Chinchorro|Elles précèdent les momies égyptiennes de près de deux mille ans.|3
+~-5000|E|Balkans|Fonte du cuivre dans la culture de Vinča|C'est l'une des plus anciennes métallurgies connues.|4
+~-5000|F|Delta du Nil|Village agricole de Mérimdé|Blé, orge et bétail gagnent la vallée du Nil.|5
+~-4500|E|Bulgarie|Trésors d'or de la nécropole de Varna|C'est le plus ancien or travaillé connu.|3
+~-4500|F|Haute-Égypte|Culture de Badari|Ses fines poteries à bord noir annoncent l'art prédynastique.|5
+~-4500|E|Bretagne|Premiers alignements de Carnac|Près de 3000 menhirs sont dressés au fil des siècles.|2
+~-4000|P|Mésopotamie|Uruk devient une véritable ville|Elle dépassera bientôt toutes les agglomérations de son temps.|2
+~-4000|F|Haute-Égypte|Culture de Nagada|Des élites et un commerce à longue distance s'y développent.|4
+~-4000|E|Ukraine|Villages géants de la culture de Tripolye|Certains regroupent plus de mille maisons disposées en cercles.|4
+~-4000|M|Andes|Domestication du lama et de l'alpaga|Ils fournissent viande, laine et transport en altitude.|3
+~-3500|A|Kazakhstan|Élevage de chevaux à Botai|On y a trouvé des traces de lait de jument.|4
+~-3500|E|Pologne|Le pot de Bronocice représente un chariot|C'est l'une des plus anciennes images de véhicule à roues.|5
+~-3500|M|Louisiane|Tertres de Watson Brake|Onze buttes de terre sont élevées par des chasseurs-cueilleurs.|5
+~-3500|F|Haute-Égypte|Tombe peinte de Hiérakonpolis|Elle porte les plus anciennes peintures murales funéraires d'Égypte.|5
+~-3500|P|Mésopotamie|Le sceau-cylindre apparaît à Uruk|Roulé sur l'argile, il sert de signature et de scellé.|3
+~-3300|E|Alpes|Mort d'Ötzi, l'homme des glaces|Une flèche dans l'épaule a causé sa mort à plus de 3000 mètres.|2
+~-3300|P|Mésopotamie|Premières tablettes écrites d'Uruk|L'écriture naît d'abord pour tenir des comptes.|2
+~-3300|F|Haute-Égypte|Étiquettes d'ivoire de la tombe U-j d'Abydos|Leurs signes comptent parmi les premiers hiéroglyphes.|5
+~-3300|A|Bas-Yangzi|Civilisation du jade de Liangzhu|Elle bâtit une cité entourée d'un vaste réseau de barrages.|4
