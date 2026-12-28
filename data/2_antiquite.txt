@@ -1,0 +1,235 @@
+~-3100|F|Égypte|Unification de l'Égypte sous Narmer|Une célèbre palette le montre coiffé des deux couronnes.|2
+~-3100|E|Orcades (Écosse)|Village de pierre de Skara Brae|Lits, étagères et foyers de pierre y sont encore en place.|4
+~-3100|P|Mésopotamie|Culture de Djemdet Nasr|L'écriture proto-cunéiforme se répand dans plusieurs cités.|5
+~-2600|F|Égypte|Construction de la grande pyramide de Khéops|Elle restera le plus haut édifice du monde pendant près de 3800 ans.|1
+~-2600|M|Pérou|Pyramides de la cité de Caral|C'est la plus ancienne ville connue des Amériques.|3
+~-2600|A|Vallée de l'Indus|Essor de Mohenjo-daro|Rues en damier, puits et égouts desservent les maisons.|2
+~-2600|P|Mésopotamie|Tombes royales d'Ur|La reine Puabi y repose avec sa suite et de somptueux bijoux.|3
+~-2500|E|Angleterre|Érection des grands sarsens de Stonehenge|Des blocs de 25 tonnes sont dressés et coiffés de linteaux.|1
+~-2500|F|Égypte|Le Sphinx de Gizeh est taillé|Il est généralement attribué au règne de Khéphren.|1
+~-2500|A|Chine du Nord|Poterie noire de la culture de Longshan|Ses coupes ont des parois fines comme une coquille d'œuf.|5
+~-2300|P|Mésopotamie|Enheduanna compose ses hymnes|Cette princesse-prêtresse est le premier auteur connu par son nom.|4
+~-2300|F|Nubie|Expéditions d'Harkhouf vers le pays de Yam|Il en rapporte un danseur pygmée qui enchante le jeune pharaon.|5
+~-2300|A|Chine|Observatoire solaire de Taosi|Des piliers alignés sur les levers du soleil rythment l'année agricole.|5
+~-2300|E|Europe centrale|Débuts de la culture d'Únětice|Elle répand l'usage du bronze au cœur du continent.|5
+~-2200|F|Égypte|Effondrement de l'Ancien Empire|Sécheresse et pouvoirs locaux affaiblissent les pharaons.|3
+~-2200|P|Mésopotamie|Déclin de l'empire d'Akkad|Une grande aridité coïncide avec la chute du premier empire connu.|3
+~-2200|E|Espagne|Débuts de la culture d'El Argar|Cette société hiérarchisée enterre ses morts sous les maisons.|5
+~-2050|F|Égypte|Montouhotep II réunifie l'Égypte|Il ouvre le Moyen Empire depuis Thèbes.|4
+-2049|E|Angleterre|Cercle de bois de Seahenge|Les cernes des chênes permettent de dater sa construction au printemps près.|5
+~-2050|P|Mésopotamie|Shulgi réorganise l'empire d'Ur|Écoles de scribes et poids standardisés renforcent l'État.|5
+~-2000|E|Crète|Premiers palais minoens|Cnossos et Phaistos deviennent des centres de stockage et de culte.|2
+~-2000|A|Steppes de l'Oural|Chars à roues à rayons de Sintashta|Les plus anciens chars connus y sont enterrés avec leurs chevaux.|4
+~-2000|M|Pérou|Temple des Mains croisées de Kotosh|C'est l'un des premiers sanctuaires décorés des Andes.|5
+~-1900|A|Chine|Palais d'Erlitou|Ce site est souvent associé à la légendaire dynastie Xia.|4
+~-1900|P|Anatolie|Comptoir assyrien de Kanesh|Des milliers de tablettes racontent la vie de marchands d'étain et de tissus.|5
+~-1900|A|Vallée de l'Indus|Abandon progressif des cités harappéennes|Le déplacement des moussons est l'une des causes avancées.|3
+~-1750|P|Mésopotamie|Code de lois de Hammurabi|Ses 282 articles sont gravés sur une stèle aujourd'hui au Louvre.|1
+~-1750|F|Soudan|Apogée du royaume de Kerma|Ses rois sont inhumés sous d'immenses tumulus.|4
+~-1600|E|Mer Égée|Éruption cataclysmique de Santorin|La ville d'Akrotiri est ensevelie sous les cendres.|3
+~-1600|A|Chine|Fondation de la dynastie Shang|Elle excelle dans la fonte de vases rituels en bronze.|3
+~-1600|M|Golfe du Mexique|Balles de caoutchouc d'El Manatí|Déposées dans une source, elles sont liées au jeu de balle.|5
+~-1600|E|Allemagne|Le disque céleste de Nebra est enterré|Il montre le Soleil, la Lune et sans doute les Pléiades.|3
+~-1500|O|Mélanésie|Expansion des navigateurs Lapita|Leurs poteries décorées jalonnent la conquête du Pacifique.|3
+~-1500|A|Inde du Nord|Composition des hymnes du Rigveda|Ils sont transmis oralement pendant des siècles avec une précision remarquable.|3
+~-1500|P|Haute-Mésopotamie|Essor du royaume du Mitanni|Il est réputé pour ses dresseurs de chevaux et ses chars.|4
+~-1400|E|Danemark|Char solaire de Trundholm|Un cheval de bronze tire un disque doré à l'or fin.|4
+~-1400|M|Golfe du Mexique|Essor de San Lorenzo, cité olmèque|Elle est célèbre pour ses têtes colossales de basalte.|3
+~-1400|P|Syrie|Hymne hourrite noté à Ougarit|C'est la plus ancienne mélodie notée presque complète.|5
+~-1350|F|Égypte|Akhenaton impose le culte d'Aton|Il fonde une nouvelle capitale à Amarna.|2
+~-1250|F|Nubie|Ramsès II fait creuser Abou Simbel|Deux fois l'an, le soleil éclaire le fond du temple.|1
+~-1250|A|Chine|Inscriptions sur os oraculaires à Anyang|Ce sont les plus anciens textes chinois connus.|3
+~-1250|E|Grèce|Porte des Lionnes de Mycènes|Elle garde l'entrée d'une citadelle aux murs dits « cyclopéens ».|2
+~-1250|P|Élam (Iran)|Ziggourat de Tchoga Zanbil|C'est l'une des mieux conservées au monde.|4
+~-1250|E|Allemagne|Bataille de la Tollense|Des centaines de guerriers s'affrontent près d'un gué, sans aucune source écrite.|5
+~-1180|P|Anatolie|Abandon de Hattusa, capitale hittite|La chute de l'empire accompagne l'effondrement de l'âge du bronze.|4
+-1178|F|Égypte|Ramsès III repousse les Peuples de la mer|Les reliefs de Médinet Habou racontent la bataille.|3
+~-1157|F|Égypte|Grève des artisans de Deir el-Médineh|C'est la plus ancienne grève documentée : leurs rations n'arrivaient plus.|4
+~-1155|P|Mésopotamie|Les Élamites pillent Babylone|Ils emportent la stèle de Hammurabi jusqu'à Suse.|5
+-1046|A|Chine|Bataille de Muye|Les Zhou renversent les Shang et invoquent le « mandat du Ciel ».|5
+~-1000|P|Levant|David fait de Jérusalem sa capitale|La date et l'ampleur de son royaume restent discutées.|2
+~-1000|M|Vallée de l'Ohio|Tertres funéraires de la culture Adena|Ils inaugurent une longue tradition de monuments de terre.|5
+~-900|M|Andes|Temple de Chavín de Huántar|Ses galeries souterraines servent à des rituels impressionnants.|4
+~-900|E|Italie|Culture villanovienne|Elle précède directement les Étrusques.|4
+~-900|O|Polynésie|Installation des Lapita aux Tonga et aux Samoa|La culture polynésienne s'y formera peu à peu.|4
+-814|F|Tunisie|Fondation légendaire de Carthage par Didon|Selon la légende, une peau de bœuf découpée en délimita le territoire.|1
+-776|E|Grèce|Premiers Jeux olympiques antiques|La course du stade est alors la seule épreuve connue.|1
+-776|A|Chine|Éclipse mentionnée dans le Livre des Odes|Elle est interprétée comme un mauvais présage pour le roi.|5
+-753|E|Italie|Fondation légendaire de Rome|La tradition l'attribue à Romulus, qui tue son frère Rémus.|1
+-722|P|Levant|Les Assyriens s'emparent de Samarie|Le royaume d'Israël disparaît et une partie de sa population est déportée.|3
+-722|A|Chine|Début des Annales des Printemps et Automnes|Cette chronique de l'État de Lu donne son nom à toute la période.|5
+-671|F|Égypte|Les Assyriens prennent Memphis|Le roi Assarhaddon chasse le pharaon kouchite Taharqa.|4
+-660|A|Japon|Avènement légendaire de l'empereur Jimmu|Le Japon célèbre encore cette fondation mythique le 11 février.|4
+~-660|E|Bosphore|Fondation de Byzance par des Grecs de Mégare|La ville deviendra Constantinople, puis Istanbul.|3
+-612|P|Mésopotamie|Chute de Ninive|Mèdes et Babyloniens abattent l'Empire assyrien.|3
+~-600|E|Provence|Fondation de Marseille par les Phocéens|Massalia est la plus ancienne ville de France.|1
+~-600|F|Mer Rouge et Atlantique|Néchao II aurait envoyé une flotte autour de l'Afrique|Hérodote rapporte ce périple de marins phéniciens.|4
+~-600|A|Inde du Nord|Essor des Mahajanapadas|Seize grands États se partagent la plaine du Gange.|5
+-587|P|Levant|Destruction du premier Temple de Jérusalem|Nabuchodonosor II déporte les élites judéennes à Babylone.|2
+-585|E|Monde grec|Thalès aurait prédit une éclipse|L'obscurité soudaine interrompt une bataille entre Lydiens et Mèdes.|3
+-563|A|Népal|Naissance traditionnelle du Bouddha|Siddhartha Gautama naît à Lumbini, selon la chronologie longue.|2
+~-561|P|Lydie (Anatolie)|Crésus monte sur le trône|Il fait frapper les premières monnaies d'or et d'argent distinctes.|3
+-551|A|Chine|Naissance de Confucius|Sa pensée marquera l'Asie orientale pendant 2500 ans.|2
+~-550|P|Iran|Cyrus le Grand renverse les Mèdes|C'est l'acte de naissance de l'Empire perse achéménide.|2
+-539|P|Mésopotamie|Cyrus entre à Babylone|Un cylindre d'argile proclame sa politique de restauration des cultes.|3
+~-540|E|Corse|Bataille navale d'Alalia|Étrusques et Carthaginois freinent l'expansion des Phocéens.|5
+-525|F|Égypte|Cambyse II conquiert l'Égypte|Le pays devient une province perse après la bataille de Péluse.|4
+~-525|E|Grèce|Naissance d'Eschyle|Il est considéré comme le père de la tragédie.|3
+-508|E|Grèce|Réformes démocratiques de Clisthène à Athènes|Il redécoupe la cité pour briser le pouvoir des grandes familles.|3
+-506|A|Chine|Bataille de Boju|Le royaume de Wu l'emporte ; Sun Tzu y aurait servi comme stratège.|5
+~-500|F|Nigeria|Figurines en terre cuite de la culture Nok|Leurs artisans maîtrisent aussi la métallurgie du fer.|3
+~-500|M|Mexique|Fondation de Monte Albán|La capitale zapotèque est bâtie sur une montagne arasée.|4
+~-500|E|Bourgogne|Tombe de la dame de Vix|Elle contient un cratère de bronze grec de 1100 litres.|3
+-499|P|Ionie (Anatolie)|Révolte des cités grecques contre les Perses|Elle déclenche les guerres médiques.|3
+-486|A|Chine|Premier tronçon du futur Grand Canal|Le roi de Wu fait relier le Yangzi à la rivière Huai.|4
+-480|E|Grèce|Bataille de Salamine|La flotte grecque piège les navires de Xerxès dans un détroit.|2
+-479|A|Chine|Mort de Confucius|Ses disciples rassembleront ses propos dans les Entretiens.|3
+-447|E|Grèce|Début du chantier du Parthénon|Périclès confie le décor au sculpteur Phidias.|1
+-445|P|Levant|Néhémie relève les murailles de Jérusalem|Il est gouverneur au nom du roi de Perse.|4
+-431|E|Grèce|Début de la guerre du Péloponnèse|Athènes et Sparte s'affrontent pendant 27 ans.|2
+-433|A|Chine|Carillon du marquis Yi de Zeng|Ses 65 cloches de bronze donnent chacune deux notes.|5
+-403|E|Grèce|Rétablissement de la démocratie à Athènes|Les Trente Tyrans sont renversés et une amnistie est votée.|3
+-403|A|Chine|Partage officiel du royaume de Jin|Trois nouveaux États naissent : c'est l'époque des Royaumes combattants.|5
+-399|E|Grèce|Condamnation à mort de Socrate|Accusé de corrompre la jeunesse, il boit la ciguë.|1
+-399|F|Égypte|Néphéritès Ier prend le pouvoir en Égypte|Il fonde une dynastie dans un pays libéré des Perses.|5
+-387|E|Grèce|Platon fonde l'Académie|L'école fonctionnera, sous diverses formes, pendant des siècles.|2
+-386|P|Empire perse|Paix du Roi dictée par Artaxerxès II|Les cités grecques d'Asie retournent sous autorité perse.|5
+-356|A|Chine|Réformes légistes de Shang Yang|Elles font de l'État de Qin une redoutable machine de guerre.|5
+-356|P|Ionie (Anatolie)|Incendie du temple d'Artémis à Éphèse|Érostrate détruit cette merveille pour devenir célèbre.|3
+-343|F|Égypte|Fin du dernier pharaon égyptien de naissance|Nectanébo II est vaincu par Artaxerxès III.|4
+-343|E|Macédoine|Aristote devient le précepteur d'Alexandre|Il enseigne au jeune prince pendant environ trois ans.|2
+-331|F|Égypte|Fondation d'Alexandrie|Alexandre en aurait dessiné lui-même le plan.|1
+-331|P|Mésopotamie|Bataille de Gaugamèles|Alexandre écrase Darius III et s'ouvre l'Empire perse.|3
+-323|P|Mésopotamie|Mort d'Alexandre le Grand à Babylone|Ses généraux se disputent aussitôt son empire.|1
+-321|A|Inde|Chandragupta fonde l'Empire maurya|Il unifie une grande partie du sous-continent.|3
+-312|E|Italie|Construction de la Via Appia|Elle relie Rome à Capoue ; on y marche encore.|3
+-312|P|Mésopotamie|Séleucos s'installe à Babylone|C'est le point de départ de l'ère séleucide.|5
+~-300|F|Égypte|Euclide rédige les Éléments à Alexandrie|Ce traité de géométrie servira de manuel pendant plus de 2000 ans.|2
+~-300|A|Japon|La riziculture yayoi se répand au Japon|Elle s'accompagne du bronze et du fer venus du continent.|4
+~-300|M|Guatemala|Grandes pyramides mayas d'El Mirador|La Danta est l'une des plus volumineuses jamais bâties.|4
+-280|F|Égypte|Achèvement du phare d'Alexandrie|Il guidera les marins pendant plus de quinze siècles.|2
+-280|E|Italie du Sud|Pyrrhus bat les Romains à Héraclée|Ses pertes énormes donnent l'expression « victoire à la Pyrrhus ».|3
+-278|A|Chine|Mort du poète Qu Yuan|La fête des bateaux-dragons commémore son suicide dans une rivière.|5
+-264|E|Sicile|Début de la première guerre punique|Rome et Carthage se disputent l'île de Sicile.|2
+-261|A|Inde|Conquête du Kalinga par Ashoka|Horrifié par le carnage, il se tourne vers le bouddhisme.|3
+-260|A|Chine|Bataille de Changping|Qin écrase Zhao dans l'une des batailles les plus meurtrières de l'Antiquité.|5
+-260|E|Sicile|Victoire navale romaine de Mylae|Les Romains abordent grâce à une passerelle mobile, le corbeau.|5
+-256|F|Tunisie|Regulus débarque en Afrique|Son expédition contre Carthage tournera au désastre.|4
+-256|A|Chine|Système d'irrigation de Dujiangyan|Il régule la rivière Min et fonctionne toujours.|5
+-238|F|Égypte|Décret de Canope|Il propose déjà d'ajouter un jour tous les quatre ans au calendrier.|4
+-238|E|Sardaigne|Rome s'empare de la Sardaigne|Elle profite de la révolte des mercenaires de Carthage.|4
+-221|A|Chine|Qin Shi Huang unifie la Chine|Écriture, poids et largeur des essieux sont standardisés.|2
+-221|E|Espagne|Hannibal prend la tête des armées carthaginoises|Il a environ 26 ans.|3
+-218|E|Alpes|Hannibal franchit les Alpes avec ses éléphants|Il perd une grande partie de son armée dans la traversée.|1
+-217|P|Gaza|Bataille de Raphia|Ptolémée IV et Antiochos III y opposent éléphants d'Afrique et d'Asie.|5
+-216|E|Italie|Bataille de Cannes|Hannibal encercle et détruit une armée romaine bien plus nombreuse.|2
+-214|A|Chine|Début de la Grande Muraille des Qin|D'anciens remparts sont reliés face aux Xiongnu.|1
+-210|A|Chine|Qin Shi Huang est enterré avec son armée de terre cuite|Des milliers de soldats grandeur nature gardent son tombeau.|1
+-209|E|Espagne|Scipion s'empare de Carthagène|Carthage perd sa principale base ibérique.|5
+-202|F|Tunisie|Bataille de Zama|Scipion bat Hannibal et met fin à la deuxième guerre punique.|2
+-202|A|Chine|Fondation de la dynastie Han|Liu Bang, d'origine paysanne, devient empereur.|2
+-196|F|Égypte|Gravure de la pierre de Rosette|Son texte en trois écritures permettra de déchiffrer les hiéroglyphes.|2
+-194|A|Corée|Wiman s'empare du royaume de Joseon|Ce réfugié venu de Chine renverse le roi qui l'avait accueilli.|5
+-168|E|Macédoine|Bataille de Pydna|Rome met fin au royaume de Macédoine.|4
+-168|A|Chine|Tombe de la dame Dai à Mawangdui|Son corps est resté presque intact pendant deux millénaires.|4
+-167|P|Levant|Révolte des Maccabées|La fête de Hanoucca en commémore l'issue.|3
+-146|F|Tunisie|Destruction de Carthage par Rome|La ville est rasée après trois ans de siège.|1
+-141|A|Chine|Avènement de l'empereur Han Wudi|Son règne de 54 ans porte les Han à leur apogée.|4
+-141|P|Mésopotamie|Les Parthes prennent la Mésopotamie|Mithridate Ier fait de son royaume un empire.|4
+-139|E|Lusitanie|Assassinat de Viriathe|Ce chef de guerre tenait tête à Rome depuis des années.|5
+-138|A|Asie centrale|Zhang Qian part explorer l'Ouest|Son voyage prépare l'ouverture des routes de la soie.|3
+-133|E|Italie|Réforme agraire de Tiberius Gracchus|Le tribun est tué lors d'une émeute à Rome.|3
+-133|P|Anatolie|Le roi de Pergame lègue son royaume à Rome|Il devient la province romaine d'Asie.|4
+-112|F|Numidie|Jugurtha entre en guerre contre Rome|Il mise sur la corruption des sénateurs.|4
+-111|A|Chine du Sud et Vietnam|Les Han conquièrent le Nanyue|Le nord du Vietnam passe sous domination chinoise.|5
+-104|A|Chine|Réforme du calendrier Taichu|Il fixe le début de l'année au printemps.|5
+-102|E|Provence|Marius écrase les Teutons à Aix|Son armée est désormais ouverte aux citoyens pauvres.|4
+-91|E|Italie|Début de la guerre sociale|Les alliés italiens réclament la citoyenneté romaine.|4
+~-91|A|Chine|Sima Qian achève ses Mémoires historiques|Cette œuvre fonde la tradition historique chinoise.|4
+-73|E|Italie|Révolte de Spartacus|Le gladiateur rassemble des dizaines de milliers d'esclaves.|1
+-74|A|Chine|Avènement de l'empereur Xuan des Han|Élevé parmi le peuple, il est l'un des souverains les plus estimés des Han.|5
+-63|P|Levant|Pompée s'empare de Jérusalem|La Judée entre dans l'orbite de Rome.|3
+-63|E|Italie|Cicéron déjoue la conjuration de Catilina|Ses discours sont devenus des modèles d'éloquence.|3
+-58|E|Gaule|Début de la guerre des Gaules|César intervient contre la migration des Helvètes.|1
+-57|A|Corée|Fondation traditionnelle du royaume de Silla|Il unifiera la péninsule sept siècles plus tard.|4
+-53|P|Haute-Mésopotamie|Désastre romain de Carrhes|Les archers montés parthes anéantissent l'armée de Crassus.|4
+-52|E|Gaule|Reddition de Vercingétorix à Alésia|César a encerclé la place par une double ligne de fortifications.|1
+-51|A|Chine|Le chef xiongnu Huhanye se soumet aux Han|La frontière nord connaît une longue paix.|5
+-44|E|Italie|Assassinat de Jules César|Il est poignardé aux ides de mars.|1
+-37|A|Corée et Mandchourie|Fondation traditionnelle du Goguryeo|Le royaume dominera longtemps le nord de la péninsule.|4
+-37|P|Levant|Hérode devient maître de Jérusalem|Il règne avec l'appui de Rome.|3
+-31|E|Grèce|Bataille d'Actium|Octave l'emporte sur Antoine et Cléopâtre.|2
+-30|F|Égypte|Mort de Cléopâtre|L'Égypte devient une province romaine.|1
+-27|E|Italie|Octave reçoit le titre d'Auguste|La République romaine laisse place à l'Empire.|1
+-25|F|Nubie|La reine Amanirenas de Koush attaque les Romains|Une tête de statue d'Auguste a été retrouvée enfouie à Méroé.|5
+-19|P|Levant|Hérode agrandit le Temple de Jérusalem|Le mur des Lamentations en est un vestige.|3
+-19|E|Italie|Mort de Virgile|Il laisse l'Énéide inachevée.|2
+9|E|Germanie|Désastre romain de Teutobourg|Arminius anéantit trois légions dans une forêt.|3
+9|A|Chine|Wang Mang usurpe le trône des Han|Ses réformes agraires et monétaires échouent.|5
+17|F|Numidie|Révolte de Tacfarinas|Cet ancien auxiliaire romain mène sept ans de guérilla.|5
+18|A|Chine|Révolte des Sourcils rouges|Les paysans se teignent les sourcils pour se reconnaître.|5
+~30|P|Levant|Crucifixion de Jésus de Nazareth|Elle a lieu à Jérusalem sous Ponce Pilate.|1
+43|E|Grande-Bretagne|Claude lance la conquête de la Bretagne|L'empereur fait même venir des éléphants.|3
+42|F|Afrique du Nord|Rome annexe la Maurétanie|Le royaume est divisé en deux provinces.|4
+43|A|Vietnam|Défaite des sœurs Trung|Elles avaient soulevé le pays contre la domination chinoise.|4
+57|A|Japon|Un royaume japonais reçoit un sceau d'or des Han|L'objet a été retrouvé par un paysan en 1784.|5
+64|E|Italie|Grand incendie de Rome|Néron en rejette la faute sur les chrétiens.|1
+70|P|Levant|Destruction du second Temple de Jérusalem|Titus prend la ville après un long siège.|2
+68|A|Chine|Temple du Cheval blanc à Luoyang|Il passe pour le premier temple bouddhiste de Chine.|4
+79|E|Italie|Éruption du Vésuve|Pompéi et Herculanum sont ensevelies.|1
+78|A|Inde|Début de l'ère Shaka|Ce calendrier est encore utilisé officiellement en Inde.|5
+97|A|Asie centrale|L'envoyé chinois Gan Ying cherche Rome|Des marins parthes l'auraient dissuadé de poursuivre.|4
+98|E|Empire romain|Trajan devient empereur|Il portera l'Empire à son extension maximale.|2
+~100|M|Mexique|Pyramide du Soleil de Teotihuacan|La cité deviendra la plus grande des Amériques.|2
+100|F|Algérie|Fondation de Timgad|Trajan y installe des vétérans dans une ville au plan en damier.|4
+~100|A|Chine|Xu Shen compile un dictionnaire des caractères|Le Shuowen classe plus de 9000 caractères par clés.|5
+106|P|Jordanie|Rome annexe le royaume nabatéen de Pétra|La cité rose contrôlait les routes de l'encens.|3
+105|A|Chine|Cai Lun perfectionne la fabrication du papier|Il emploie écorces, chiffons et filets de pêche.|2
+106|E|Carpates|Conquête de la Dacie|Son or finance les grands travaux de Trajan.|3
+122|E|Grande-Bretagne|Construction du mur d'Hadrien|Il barre l'île sur 117 kilomètres.|2
+132|A|Chine|Zhang Heng présente un détecteur de séismes|Une bille tombait de la gueule d'un dragon de bronze.|4
+132|P|Levant|Révolte de Bar Kokhba|Son échec entraîne la dispersion d'une partie des Juifs.|4
+~150|F|Égypte|Ptolémée rédige sa Géographie à Alexandrie|Il y recense des milliers de lieux avec leurs coordonnées.|3
+150|A|Inde|Inscription de Rudradaman à Junagadh|C'est l'un des premiers grands textes officiels en sanskrit classique.|5
+166|A|Chine|Une ambassade « romaine » arrive à la cour des Han|C'est le premier contact direct attesté par les sources chinoises.|4
+166|E|Empire romain|La peste antonine frappe Rome|Elle aurait tué des millions de personnes.|3
+192|E|Italie|Assassinat de l'empereur Commode|Il est étranglé par un lutteur.|3
+~192|A|Vietnam|Fondation du royaume de Champa|Il dominera la côte centrale pendant plus d'un millénaire.|4
+193|F|Libye|Un Africain, Septime Sévère, devient empereur romain|Il embellira sa ville natale, Leptis Magna.|3
+208|A|Chine|Bataille de la Falaise rouge|Une flotte immense est détruite par des brûlots.|4
+208|E|Écosse|Septime Sévère fait campagne en Calédonie|Il mourra à York trois ans plus tard.|5
+212|E|Empire romain|Édit de Caracalla|Presque tous les hommes libres de l'Empire deviennent citoyens.|3
+224|P|Iran|Ardachir fonde l'Empire sassanide|Il renverse les Parthes et ravive la tradition perse.|3
+226|A|Chine du Sud|Le marchand romain Qin Lun est reçu par le roi de Wu|Les annales chinoises racontent leur entretien.|5
+238|F|Tunisie|Révolte des Gordiens à Thysdrus|L'année voit se succéder six empereurs romains.|5
+239|A|Japon|La reine Himiko envoie une ambassade en Chine|Cette souveraine chamane dirige le Yamatai.|4
+248|E|Italie|Rome fête son millième anniversaire|L'empereur Philippe l'Arabe organise des jeux grandioses.|4
+248|A|Vietnam|Soulèvement de Dame Triệu|La légende la montre combattant à dos d'éléphant.|5
+260|P|Haute-Mésopotamie|L'empereur Valérien est capturé par les Perses|C'est une humiliation sans précédent pour Rome.|4
+260|E|Gaule|Postumus fonde un Empire des Gaules|Il fera sécession de Rome pendant quatorze ans.|4
+270|F|Égypte|Zénobie de Palmyre s'empare de l'Égypte|La reine contrôle un temps l'Orient romain.|3
+271|E|Italie|Construction du mur d'Aurélien|Rome n'avait plus de nouvelle enceinte depuis des siècles.|4
+293|E|Empire romain|Dioclétien instaure la tétrarchie|Quatre empereurs se partagent le pouvoir.|3
+292|M|Guatemala|Stèle 29 de Tikal|C'est l'une des plus anciennes dates mayas des basses terres.|5
+301|P|Arménie|L'Arménie adopte le christianisme|Elle est considérée comme le premier État officiellement chrétien.|3
+301|E|Empire romain|Édit du Maximum|Dioclétien tente de plafonner les prix et les salaires.|4
+313|E|Italie|Édit de Milan|Il accorde la liberté de culte aux chrétiens.|2
+313|A|Corée|Le Goguryeo s'empare de Lelang|Quatre siècles de présence chinoise prennent fin.|5
+~320|A|Inde|Fondation de l'Empire gupta|Sciences et arts connaîtront un âge d'or.|3
+~330|F|Éthiopie|Conversion du roi Ezana d'Aksoum|Ses monnaies portent désormais la croix chrétienne.|4
+330|E|Bosphore|Inauguration de Constantinople|Constantin en fait la nouvelle capitale impériale.|2
+378|E|Thrace|Bataille d'Andrinople|Les Goths écrasent l'armée romaine et tuent l'empereur Valens.|3
+378|M|Guatemala|Un nouveau pouvoir s'impose à Tikal|Il est venu, ou inspiré, de la lointaine Teotihuacan.|4
+391|F|Égypte|Destruction du Sérapéum d'Alexandrie|Le grand temple païen est abattu par des chrétiens.|4
+391|A|Corée|Avènement de Gwanggaeto le Grand|Il étend le Goguryeo jusqu'en Mandchourie.|5
+399|A|Asie centrale|Le moine Faxian part pour l'Inde|Il en rapportera des textes bouddhiques en Chine.|4
+410|E|Italie|Sac de Rome par les Wisigoths d'Alaric|La ville n'avait pas été prise depuis huit siècles.|2
+410|P|Mésopotamie|Synode de Séleucie-Ctésiphon|L'Église de Perse s'organise de façon autonome.|5
+426|M|Honduras|Fondation de la dynastie de Copán|Elle comptera seize souverains successifs.|4
+426|F|Algérie|Augustin achève La Cité de Dieu à Hippone|L'ouvrage répond au choc du sac de Rome.|3
+431|M|Mexique|Début de la dynastie maya de Palenque|Son roi le plus célèbre sera Pakal.|4
+431|P|Ionie (Anatolie)|Concile d'Éphèse|Il condamne Nestorius et reconnaît Marie comme « mère de Dieu ».|4
+439|F|Tunisie|Les Vandales prennent Carthage|Rome perd son grenier à blé.|3
+439|A|Chine|Les Wei du Nord unifient la Chine septentrionale|Ces souverains d'origine nomade favorisent le bouddhisme.|5
+451|E|Gaule|Bataille des champs Catalauniques|Romains et Wisigoths arrêtent Attila.|2
+451|P|Arménie|Bataille d'Avarayr|Les Arméniens défendent leur foi chrétienne face aux Perses.|5
