@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Au Même Moment dans le Monde</title>
+<meta name="claude:search" content="Jeu éducatif compétitif en français sur l'histoire du monde : un événement s'affiche et il faut deviner ce qui se passait ailleurs à la même époque. 1000 questions sur cinq niveaux, cote Elo et rangs, défi quotidien, survie, duels par code, carte du monde, atlas de cartes à collectionner et révision des erreurs. Style carte ancienne, bleu nuit et or.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Marcellus&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11/dist/index.global.js"></script>
+<style type="text/tailwindcss">
+@theme {
+  --color-nuit: #0b1120; --color-ardoise: #0f172a; --color-parchemin: #1b2436;
+  --color-or: #d4af37; --color-ambre: #fbbf24; --color-ivoire: #f3ead3; --color-brume: #b9bccb;
+  --font-titre: Marcellus, Georgia, serif;
+  --font-texte: "Alegreya Sans", system-ui, sans-serif;
+}
+</style>
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#0b1120;color:#f3ead3;font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+button{cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+.carte{background:linear-gradient(160deg,#1e283c,#141d30);border:1px solid rgba(212,175,55,.38);border-radius:6px}
+button.carte:not(:disabled):hover{border-color:#fbbf24}
+.double{box-shadow:inset 0 0 0 4px #141d30,inset 0 0 0 5px rgba(212,175,55,.28)}
+.btn-or{background:#d4af37;color:#0b1120;border-radius:6px;padding:.75rem 1.25rem;font:400 1.2rem/1.3 Marcellus,Georgia,serif}
+.btn-or:hover{background:#fbbf24}
+.btn-ligne{border:1px solid rgba(212,175,55,.6);border-radius:6px;padding:.75rem 1.25rem;font:400 1.2rem/1.3 Marcellus,Georgia,serif}
+.btn-ligne:hover{border-color:#fbbf24;color:#fbbf24}
+.lien{min-height:44px;padding-right:.75rem;color:#b9bccb;text-decoration:underline;text-underline-offset:4px}
+.lien:hover{color:#fbbf24}
+.champ{width:100%;background:#0f172a;border:1px solid rgba(212,175,55,.6);border-radius:6px;padding:.75rem 1rem;font-size:1.1rem;color:#f3ead3}
+.choix.juste{background:#14532d;border-color:#4ade80}
+.choix.faux{background:#7f1d1d;border-color:#f87171;animation:secouer .35s}
+.choix.neutre{opacity:.6}
+.choix.elimine{opacity:.3;text-decoration:line-through}
+.outil{min-height:48px;border:1px solid rgba(212,175,55,.5);border-radius:6px;padding:.4rem .5rem;line-height:1.2}
+.outil:not(:disabled):hover{border-color:#fbbf24}
+.outil:disabled{opacity:.4}
+#btn-mise{border-color:rgba(251,191,36,.7)}
+#btn-mise[aria-pressed=true]{background:#fbbf24;color:#0b1120;border-color:#fbbf24}
+.rail{position:relative;height:14px}
+.rail::before{content:"";position:absolute;inset:6px 0;background:rgba(212,175,55,.25)}
+.rail i{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#d4af37}
+.rail b{position:absolute;top:1px;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:2px solid #0b1120}
+.filtre{min-height:44px;border:1px solid rgba(212,175,55,.5);border-radius:99px;padding:0 1rem}
+.filtre[aria-pressed=true]{background:#d4af37;color:#0b1120;border-color:#d4af37;font-weight:700}
+.onglet{min-height:44px;padding:0 .25rem;border-bottom:3px solid transparent;font:400 1.15rem Marcellus,Georgia,serif;color:#b9bccb}
+.onglet[aria-pressed=true]{border-color:#fbbf24;color:#f3ead3}
+.monde{display:block;width:100%;aspect-ratio:2;background:#14305a;border:1px solid rgba(212,175,55,.45);border-radius:6px;touch-action:pan-y;cursor:grab;user-select:none}
+.fixe .monde{cursor:default}
+.btn-carte{width:44px;height:44px;background:#0b1120;border:1px solid rgba(212,175,55,.6);border-radius:6px;font-size:1.25rem}
+.btn-carte:hover{border-color:#fbbf24}
+.arc{stroke-dasharray:1;animation:tracer 1.1s ease-out both .25s}
+.illustration{display:block;width:100%;border-radius:4px}
+.delta{animation:monter .5s ease-out both}
+.vue{animation:paraitre .25s ease-out}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+@keyframes tracer{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes monter{from{transform:translateY(14px) scale(.8);opacity:0}60%{transform:translateY(-3px) scale(1.12)}}
+@keyframes paraitre{from{opacity:0}}
+@keyframes secouer{25%{transform:translateX(-5px)}50%{transform:translateX(5px)}75%{transform:translateX(-3px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="font-texte">
+
+<main id="vue-connexion" class="vue mx-auto grid min-h-screen max-w-6xl content-center items-center gap-x-12 gap-y-3 px-4 py-4 md:grid-cols-2">
+  <canvas id="globe" class="mx-auto block aspect-square w-full max-w-[220px] md:order-2 md:max-w-[520px]" role="img" aria-label="Globe terrestre ancien, avec des villes reliées par des arcs dorés"></canvas>
+  <div>
+    <h1 class="font-titre text-4xl leading-tight text-balance md:text-5xl">Au Même Moment dans le Monde</h1>
+    <p class="mt-3 max-w-prose text-lg text-brume">Pendant qu'on élève les pyramides de Gizeh, que se passe-t-il ailleurs ? Reliez les événements, gagnez de l'Elo, montez sur le podium.</p>
+    <form id="form-connexion" class="mt-5 grid gap-3" autocomplete="off">
+      <label for="champ-pseudo" class="font-bold">Votre pseudonyme</label>
+      <input id="champ-pseudo" class="champ" maxlength="16" placeholder="3 à 16 caractères" autocapitalize="off" spellcheck="false">
+      <p id="erreur-pseudo" class="text-red-300" role="alert" hidden></p>
+      <button id="btn-connexion" type="submit" class="btn-or">Entrer dans le jeu</button>
+      <p class="text-brume">Vous avez déjà joué sur cet appareil ? Saisissez le même pseudo pour retrouver votre profil.</p>
+    </form>
+    <p id="alerte-donnees" class="mt-4 text-red-300" role="alert" hidden>Les questions n'ont pas pu être chargées. Vérifiez que le dossier « donnees » est à côté de index.html, puis rechargez la page.</p>
+  </div>
+</main>
+
+<main id="vue-menu" class="vue mx-auto max-w-5xl px-4 py-4" hidden>
+  <h1 id="menu-titre" tabindex="-1" class="font-titre text-2xl outline-none md:text-3xl">Au Même Moment dans le Monde</h1>
+  <button id="btn-profil" type="button" class="carte mt-3 flex w-full items-center gap-3 px-4 py-3 text-left">
+    <span id="menu-badge"></span>
+    <span class="min-w-0 flex-1">
+      <span id="menu-pseudo" class="block truncate font-titre text-xl"></span>
+      <span id="menu-rang" class="block text-brume"></span>
+    </span>
+    <span class="text-right"><span id="menu-elo" class="block font-titre text-2xl text-ambre"></span><span class="block text-brume">Elo</span></span>
+  </button>
+  <nav class="mt-3 grid gap-3 md:grid-cols-3" aria-label="Modes de jeu">
+    <button id="btn-classe" type="button" class="rounded-md bg-or px-5 py-4 text-left text-nuit hover:bg-ambre md:col-span-2">
+      <span class="block font-titre text-3xl">Classé Elo</span>
+      <span class="block">10 questions à votre niveau, pour gagner des rangs</span>
+    </button>
+    <button id="btn-quotidien" type="button" class="carte px-5 py-3 text-left">
+      <span class="block font-titre text-2xl text-ambre">Défi quotidien</span>
+      <span id="menu-quotidien" class="block text-brume"></span>
+    </button>
+  </nav>
+  <div class="mt-3 grid grid-cols-2 gap-3 md:grid-cols-3">
+    <button id="btn-survie" type="button" class="carte px-4 py-3 text-left"><span class="block font-titre text-xl text-ambre">Survie</span><span id="menu-survie" class="block leading-snug text-brume"></span></button>
+    <button id="btn-duel" type="button" class="carte px-4 py-3 text-left"><span class="block font-titre text-xl text-ambre">Duel</span><span class="block leading-snug text-brume">Défiez un ami par code</span></button>
+    <button id="btn-revision" type="button" class="carte px-4 py-3 text-left"><span class="block font-titre text-xl text-ambre">Piège mémoriel</span><span id="menu-revision" class="block leading-snug text-brume"></span></button>
+    <button id="btn-classement" type="button" class="carte px-4 py-3 text-left"><span class="block font-titre text-xl text-ambre">Podium</span><span id="menu-classement" class="block leading-snug text-brume"></span></button>
+    <button id="btn-atlas" type="button" class="carte col-span-2 px-4 py-3 text-left"><span class="block font-titre text-xl text-ambre">Frise et atlas</span><span id="menu-atlas" class="block leading-snug text-brume"></span></button>
+  </div>
+  <div class="fixe mt-6 hidden md:block">
+    <h2 class="mb-2 font-titre text-xl">Votre atlas</h2>
+    <div id="menu-carte"></div>
+  </div>
+  <p id="alerte-stockage" class="mt-4 text-red-300" hidden>Votre navigateur bloque l'enregistrement : votre progression sera perdue à la fermeture de la page.</p>
+</main>
+
+<main id="vue-jeu" class="vue mx-auto max-w-3xl px-4 pt-2 pb-10" hidden>
+  <header class="flex items-center justify-between gap-3">
+    <button id="btn-quitter" type="button" class="lien">Menu</button>
+    <p id="jeu-position" class="text-center font-titre text-lg"></p>
+    <p class="text-right font-bold text-ambre"><span id="jeu-compteur"></span></p>
+  </header>
+  <div id="barre" class="mt-1 h-1.5 overflow-hidden rounded bg-parchemin" role="progressbar" aria-label="Progression" aria-valuemin="0">
+    <div id="barre-remplie" class="h-full bg-or transition-all duration-300" style="width:0"></div>
+  </div>
+  <section class="carte double mt-3 px-6 py-4" aria-labelledby="ancre-titre">
+    <p class="flex flex-wrap justify-between gap-x-4 text-brume"><span id="ancre-lieu"></span><span id="ancre-niveau"></span></p>
+    <h2 id="ancre-titre" tabindex="-1" class="mt-1 font-titre text-2xl leading-tight text-balance outline-none md:text-3xl"></h2>
+    <p id="ancre-date" class="mt-1 text-lg font-bold text-ambre"></p>
+    <p id="ancre-description" class="mt-1 text-brume"></p>
+  </section>
+  <h3 class="mt-4 font-titre text-xl">Que se passe-t-il ailleurs, au même moment ?</h3>
+  <div id="choix" class="mt-2 grid gap-2.5 sm:grid-cols-2"></div>
+  <div id="outils" class="mt-4">
+    <div class="grid grid-cols-3 gap-2" role="group" aria-label="Jokers, une utilisation chacun par partie">
+      <button id="joker-moitie" type="button" class="outil"><span class="block font-bold">50/50</span><span class="block text-base text-brume">2 en moins</span></button>
+      <button id="joker-zoom" type="button" class="outil"><span class="block font-bold">Zoom</span><span class="block text-base text-brume">Continent</span></button>
+      <button id="joker-date" type="button" class="outil"><span class="block font-bold">Indice</span><span class="block text-base text-brume">Époque</span></button>
+    </div>
+    <button id="btn-mise" type="button" class="outil mt-2 w-full px-4 text-left" aria-pressed="false"><span class="block font-bold">Quitte ou double</span><span id="mise-enjeu" class="block text-base"></span></button>
+    <div id="aide" class="mt-3" aria-live="polite"></div>
+  </div>
+  <section id="retour" class="mt-5" aria-live="polite" hidden>
+    <div class="flex items-baseline justify-between gap-4">
+      <h3 id="retour-verdict" class="font-titre text-2xl"></h3>
+      <p id="retour-delta" class="font-titre text-2xl whitespace-nowrap"></p>
+    </div>
+    <p id="retour-note" class="text-brume"></p>
+    <div id="retour-carte" class="mt-3"></div>
+    <div id="retour-faits" class="mt-3 grid gap-3"></div>
+    <h4 class="mt-5 font-titre text-xl">Frise de simultanéité</h4>
+    <p class="text-brume">Le trait doré marque l'événement de départ.</p>
+    <ol id="retour-frise" class="mt-1 divide-y divide-or/20"></ol>
+    <div class="sticky bottom-0 -mx-4 bg-nuit/95 px-4 py-3"><button id="btn-suivante" type="button" class="btn-or w-full">Question suivante</button></div>
+  </section>
+</main>
+
+<main id="vue-fin" class="vue mx-auto max-w-2xl px-4 py-6" hidden>
+  <section class="carte double px-6 py-6 text-center">
+    <h2 id="fin-titre" tabindex="-1" class="font-titre text-3xl text-balance outline-none"></h2>
+    <p id="fin-score" class="mt-3 font-titre text-6xl text-ambre"></p>
+    <p id="fin-detail" class="mt-1 text-xl"></p>
+    <p id="fin-message" class="mx-auto mt-3 max-w-prose text-brume"></p>
+    <div id="fin-courbe" class="mt-5" hidden></div>
+    <div id="fin-partage" class="mt-5" hidden>
+      <p id="partage-texte" class="rounded bg-nuit px-4 py-3 text-left break-words whitespace-pre-line select-all"></p>
+      <button id="btn-partager" type="button" class="btn-or mt-3 w-full">Copier pour partager</button>
+    </div>
+    <div class="mt-4 grid gap-3 sm:grid-cols-2">
+      <button id="btn-rejouer" type="button" class="btn-ligne">Rejouer</button>
+      <button id="btn-menu-fin" type="button" class="btn-ligne">Retour au menu</button>
+    </div>
+  </section>
+  <section id="fin-cartes" class="mt-7" hidden>
+    <h3 class="font-titre text-2xl">Cartes débloquées</h3>
+    <div id="fin-cartes-liste" class="mt-3 grid grid-cols-2 gap-3"></div>
+  </section>
+  <section id="fin-revoir" class="mt-7" hidden>
+    <h3 class="font-titre text-2xl">À retenir</h3>
+    <ul id="fin-liste" class="mt-1 divide-y divide-or/20"></ul>
+  </section>
+</main>
+
+<main id="vue-classement" class="vue mx-auto max-w-3xl px-4 pt-2 pb-10" hidden>
+  <button type="button" class="lien" data-menu>Menu</button>
+  <h2 id="classement-titre" tabindex="-1" class="font-titre text-3xl outline-none">Classement général</h2>
+  <p id="classement-sous-titre" class="text-brume"></p>
+  <div id="classement-filtres" class="mt-3 flex flex-wrap gap-2" role="group" aria-label="Type de classement"></div>
+  <ol id="podium" class="mt-6 grid grid-cols-3 items-end gap-2"></ol>
+  <ol id="classement-liste" class="mt-4 divide-y divide-or/20"></ol>
+  <p class="mt-4 text-brume">Les joueurs marqués « fictif » sont inventés : ils animent le classement tant que le jeu n'est pas relié à un serveur.</p>
+</main>
+
+<main id="vue-profil" class="vue mx-auto max-w-3xl px-4 pt-2 pb-10" hidden>
+  <button type="button" class="lien" data-menu>Menu</button>
+  <section class="carte double flex flex-wrap items-center gap-4 px-6 py-5">
+    <span id="profil-badge"></span>
+    <div class="min-w-0 flex-1">
+      <h2 id="profil-pseudo" tabindex="-1" class="font-titre text-3xl break-words outline-none"></h2>
+      <p id="profil-rang" class="text-lg"></p>
+    </div>
+    <div class="w-full">
+      <div class="h-2 overflow-hidden rounded bg-nuit"><div id="profil-jauge" class="h-full bg-or"></div></div>
+      <p id="profil-suivant" class="mt-1 text-brume"></p>
+    </div>
+  </section>
+  <dl id="profil-chiffres" class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4"></dl>
+  <div id="profil-courbe" class="mt-6"></div>
+  <h3 class="mt-6 font-titre text-2xl">Précision par époque</h3>
+  <ul id="profil-stats" class="mt-2 grid gap-3"></ul>
+  <h3 class="mt-8 font-titre text-2xl">Compte</h3>
+  <form id="form-renommer" class="mt-2 grid gap-3 sm:grid-cols-[1fr_auto]" autocomplete="off">
+    <label for="champ-renommer" class="font-bold sm:col-span-2">Changer de pseudonyme</label>
+    <input id="champ-renommer" class="champ" maxlength="16" autocapitalize="off" spellcheck="false">
+    <button type="submit" class="btn-ligne">Enregistrer</button>
+    <p id="message-renommer" class="sm:col-span-2" role="status"></p>
+  </form>
+  <button id="btn-deconnexion" type="button" class="btn-ligne mt-4 w-full">Se déconnecter</button>
+</main>
+
+<main id="vue-atlas" class="vue mx-auto max-w-4xl px-4 pt-2 pb-10" hidden>
+  <button type="button" class="lien" data-menu>Menu</button>
+  <h2 id="atlas-titre" tabindex="-1" class="font-titre text-3xl outline-none">Frise et atlas</h2>
+  <div class="mt-2 flex gap-6" role="group" aria-label="Rubrique">
+    <button id="onglet-frise" type="button" class="onglet" aria-pressed="true">Frise</button>
+    <button id="onglet-collection" type="button" class="onglet" aria-pressed="false">Collection</button>
+  </div>
+  <div id="atlas-filtres" class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filtrer par époque"></div>
+  <p id="atlas-compte" class="mt-4 font-bold text-ambre" aria-live="polite"></p>
+  <div id="collection-carte" class="mt-3" hidden></div>
+  <ol id="frise-liste" class="mt-2 border-l-2 border-or/50"></ol>
+  <div id="collection-liste" class="mt-4 grid grid-cols-2 gap-3 md:grid-cols-3" hidden></div>
+  <button id="btn-plus" type="button" class="btn-ligne mt-5 w-full">Afficher plus</button>
+</main>
+
+<main id="vue-revision" class="vue mx-auto max-w-3xl px-4 pt-2 pb-10" hidden>
+  <button type="button" class="lien" data-menu>Menu</button>
+  <h2 id="revision-titre" tabindex="-1" class="font-titre text-3xl outline-none">Piège mémoriel</h2>
+  <p id="revision-intro" class="mt-1 text-brume"></p>
+  <button id="btn-lancer-revision" type="button" class="btn-or mt-4 w-full">Lancer la révision</button>
+  <ul id="revision-liste" class="mt-5 grid gap-3"></ul>
+</main>
+
+<main id="vue-duel" class="vue mx-auto max-w-3xl px-4 pt-2 pb-10" hidden>
+  <button type="button" class="lien" data-menu>Menu</button>
+  <h2 id="duel-titre" tabindex="-1" class="font-titre text-3xl outline-none">Duel</h2>
+  <section class="carte mt-3 px-5 py-5">
+    <h3 class="font-titre text-2xl">Lancer un défi</h3>
+    <p class="mt-1 text-brume">Jouez 7 questions, puis envoyez le code à un ami : il aura exactement la même série.</p>
+    <button id="btn-creer-duel" type="button" class="btn-or mt-4 w-full">Jouer ma série</button>
+  </section>
+  <form id="form-duel" class="carte mt-4 px-5 py-5" autocomplete="off">
+    <h3 class="font-titre text-2xl">Relever un défi</h3>
+    <label for="champ-code" class="mt-1 block text-brume">Collez le code ou le message reçu</label>
+    <input id="champ-code" class="champ mt-2" placeholder="amm2-…" autocapitalize="off" spellcheck="false">
+    <p id="duel-message" class="mt-2" role="status"></p>
+    <button type="submit" class="btn-ligne mt-3 w-full">Relever le défi</button>
+  </form>
+  <section id="duel-historique" class="mt-6" hidden>
+    <h3 class="font-titre text-2xl">Mes duels</h3>
+    <ul id="duel-liste" class="mt-1 divide-y divide-or/20"></ul>
+  </section>
+</main>
+
+<script src="carte.js"></script>
+<script src="donnees/niveau-1.js"></script>
+<script src="donnees/niveau-2.js"></script>
+<script src="donnees/niveau-3.js"></script>
+<script src="donnees/niveau-4.js"></script>
+<script src="donnees/niveau-5.js"></script>
+<script src="moteur.js"></script>
+<script src="depot.js"></script>
+<script src="monde.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
