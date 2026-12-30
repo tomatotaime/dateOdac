@@ -3,15 +3,15 @@
 
 const QUESTIONS = (window.LOTS || []).flat().sort((a, b) => (a.id < b.id ? -1 : 1));
 const EPOQUES = ['Préhistoire', 'Antiquité', 'Moyen Âge', 'Époque moderne', 'XIXe siècle', 'XXe siècle', 'XXIe siècle'];
-const COTES = [0, 800, 1000, 1200, 1450, 1700]; // ratingQuestion pour les niveaux 1 à 5
-const ELO_DEPART = 1000;
+const COTES = [0, 150, 300, 500, 750, 1000]; // ratingQuestion pour les niveaux 1 à 5
+const ELO_DEPART = 200;
 const RANGS = [
   { nom: 'Bronze', min: 0, couleur: '#cd8b52' },
-  { nom: 'Argent', min: 1100, couleur: '#c9d1dc' },
-  { nom: 'Or', min: 1250, couleur: '#fbbf24' },
-  { nom: 'Platine', min: 1400, couleur: '#7dd3c8' },
-  { nom: 'Diamant', min: 1600, couleur: '#7cc4ff' },
-  { nom: 'Grand Maître', min: 1850, couleur: '#ff8f70' },
+  { nom: 'Argent', min: 150, couleur: '#c9d1dc' },
+  { nom: 'Or', min: 300, couleur: '#fbbf24' },
+  { nom: 'Platine', min: 500, couleur: '#7dd3c8' },
+  { nom: 'Diamant', min: 750, couleur: '#7cc4ff' },
+  { nom: 'Grand Maître', min: 1100, couleur: '#ff8f70' },
 ];
 
 /* ---------- Hasard ---------- */
